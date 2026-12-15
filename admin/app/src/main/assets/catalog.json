@@ -1,0 +1,3527 @@
+{
+ "version": 1,
+ "generated_at": "2026-11-27T08:06:21.034259+00:00",
+ "source": {
+  "drive_folder_id": "1V6f7enRcBWD9I4lKPbxdYl82Yfh6y1km",
+  "drive_folder_name": "المكتبة",
+  "note": "Catalog excludes القرآن الكريم كاملاً per user request (2026-11-27). Folder was NOT deleted from Google Drive, only excluded from the app catalog."
+ },
+ "stages": [
+  {
+   "id": "primary",
+   "name": "المرحلة الابتدائية",
+   "drive_folder_id": "1ZhazNkxxZOlbFSKfrPWUSKbrzlcTf3fA",
+   "grades": [
+    {
+     "id": "primary-grade-1",
+     "name": "الصف السادس الابتدائي",
+     "drive_folder_id": "1gp8vhQ_Gjvm5e2ft8ygVz_f90KmnqiBi",
+     "categories": [
+      {
+       "id": "primary-grade-1-cat-1",
+       "name": "الكتب الدراسية",
+       "drive_folder_id": "1gp8vhQ_Gjvm5e2ft8ygVz_f90KmnqiBi",
+       "source_note": "ملفات مباشرة داخل مجلد الصف في Drive؛ لا توجد مجلدات فرعية لهذا الصف",
+       "items": [
+        {
+         "id": "1wxgdDCkjCvz7_bbVEg2RML6gK7hbiDp-",
+         "name": "تكنولوجيا معلومات - سادس ابتدائي (1).pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 7381413,
+         "modifiedTime": "2026-10-13T15:34:09.734Z",
+         "webViewLink": "https://drive.google.com/file/d/1wxgdDCkjCvz7_bbVEg2RML6gK7hbiDp-/view?usp=drivesdk"
+        },
+        {
+         "id": "1AKkP4hsq2YpBQ03dJl0XRlD_7XRPo05T",
+         "name": "التربية الإسلامية - سادس ابتدائي (1).pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 9670933,
+         "modifiedTime": "2026-10-13T15:34:08.406Z",
+         "webViewLink": "https://drive.google.com/file/d/1AKkP4hsq2YpBQ03dJl0XRlD_7XRPo05T/view?usp=drivesdk"
+        },
+        {
+         "id": "1xUjaqvT0sYGhTY-04kaJyiZUB3RfQuej",
+         "name": "الجغرافيا - سادس ابتدائي (1).pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 10774792,
+         "modifiedTime": "2026-10-13T15:34:06.970Z",
+         "webViewLink": "https://drive.google.com/file/d/1xUjaqvT0sYGhTY-04kaJyiZUB3RfQuej/view?usp=drivesdk"
+        },
+        {
+         "id": "1-UnkWVVQl3uJf5J5RkJfikKfQ1MyZx4A",
+         "name": "اللغة العربية - سادس ابتدائي (1).pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 15752227,
+         "modifiedTime": "2026-10-13T15:34:05.905Z",
+         "webViewLink": "https://drive.google.com/file/d/1-UnkWVVQl3uJf5J5RkJfikKfQ1MyZx4A/view?usp=drivesdk"
+        },
+        {
+         "id": "1VdXg16NT0zs1EwMaLTsjEsnX4N8IuxhO",
+         "name": "التاريخ - سادس ابتدائي (1).pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 15294584,
+         "modifiedTime": "2026-10-13T15:34:04.765Z",
+         "webViewLink": "https://drive.google.com/file/d/1VdXg16NT0zs1EwMaLTsjEsnX4N8IuxhO/view?usp=drivesdk"
+        },
+        {
+         "id": "1Ng1LPx_F0_9h1-TXU_F6JjYo4bw3ruV_",
+         "name": "العلوم - سادس ابتدائي (1).pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 11846946,
+         "modifiedTime": "2026-10-13T15:34:03.696Z",
+         "webViewLink": "https://drive.google.com/file/d/1Ng1LPx_F0_9h1-TXU_F6JjYo4bw3ruV_/view?usp=drivesdk"
+        },
+        {
+         "id": "1bvcb2heEsMNbo5OHWMPeKzqAhl8OE4Y0",
+         "name": "الرياضيات - سادس ابتدائي (1).pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 22044219,
+         "modifiedTime": "2026-10-13T15:34:02.118Z",
+         "webViewLink": "https://drive.google.com/file/d/1bvcb2heEsMNbo5OHWMPeKzqAhl8OE4Y0/view?usp=drivesdk"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "primary-grade-2",
+     "name": "الصف الخامس الابتدائي",
+     "drive_folder_id": "1PGRzdnKB3nhzsaXZCp6Oe3VNimZYviUL",
+     "categories": [
+      {
+       "id": "primary-grade-2-cat-1",
+       "name": "الكتب الدراسية",
+       "drive_folder_id": "1PGRzdnKB3nhzsaXZCp6Oe3VNimZYviUL",
+       "source_note": "ملفات مباشرة داخل مجلد الصف في Drive؛ لا توجد مجلدات فرعية لهذا الصف",
+       "items": [
+        {
+         "id": "1ciLr45tBdFTwx14BftyZ9sO_hagTTzQ3",
+         "name": "الجغرافيا - خامس ابتدائي.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 7554967,
+         "modifiedTime": "2026-10-13T15:18:07.969Z",
+         "webViewLink": "https://drive.google.com/file/d/1ciLr45tBdFTwx14BftyZ9sO_hagTTzQ3/view?usp=drivesdk"
+        },
+        {
+         "id": "1lKGFvyZc6JiVwxqxiPbLPOAYg8YRBRwI",
+         "name": "الرياضيات - خامس ابتدائي.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 8963543,
+         "modifiedTime": "2026-10-13T15:18:07.065Z",
+         "webViewLink": "https://drive.google.com/file/d/1lKGFvyZc6JiVwxqxiPbLPOAYg8YRBRwI/view?usp=drivesdk"
+        },
+        {
+         "id": "1MXRg5x7Qp5Ewgr36LmVkzHL-EK1BNrcr",
+         "name": "التاريخ - خامس ابتدائي.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 21125599,
+         "modifiedTime": "2026-10-13T15:18:06.378Z",
+         "webViewLink": "https://drive.google.com/file/d/1MXRg5x7Qp5Ewgr36LmVkzHL-EK1BNrcr/view?usp=drivesdk"
+        },
+        {
+         "id": "16fMzXAPpvg46qjv7_vVWMfELv-1o_9ds",
+         "name": "التربية الإسلامية - خامس ابتدائي.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 19415765,
+         "modifiedTime": "2026-10-13T15:18:05.555Z",
+         "webViewLink": "https://drive.google.com/file/d/16fMzXAPpvg46qjv7_vVWMfELv-1o_9ds/view?usp=drivesdk"
+        },
+        {
+         "id": "1WAYjCG0m9IbTRPO5-_U3_tRv9Q33zgXP",
+         "name": "اللغة العربية - خامس ابتدائي.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 29710523,
+         "modifiedTime": "2026-10-13T15:18:04.762Z",
+         "webViewLink": "https://drive.google.com/file/d/1WAYjCG0m9IbTRPO5-_U3_tRv9Q33zgXP/view?usp=drivesdk"
+        },
+        {
+         "id": "1p06lkFitCa4mTLxDFFBE2v_QrRfcESpW",
+         "name": "التربية الفنية - خامس ابتدائي.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 48271000,
+         "modifiedTime": "2026-10-13T15:18:03.930Z",
+         "webViewLink": "https://drive.google.com/file/d/1p06lkFitCa4mTLxDFFBE2v_QrRfcESpW/view?usp=drivesdk"
+        },
+        {
+         "id": "1LDlVj2z_oCQIRHDAuW0-gCHeucX7cOmR",
+         "name": "العلوم الطبيعية - خامس ابتدائي.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 23265819,
+         "modifiedTime": "2026-10-13T15:18:02.758Z",
+         "webViewLink": "https://drive.google.com/file/d/1LDlVj2z_oCQIRHDAuW0-gCHeucX7cOmR/view?usp=drivesdk"
+        },
+        {
+         "id": "1ZbWg1d9va1b35fhzMoMaWY3HP-PygnIN",
+         "name": "تكنولوجيا معلومات - خامس ابتدائي.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 11431205,
+         "modifiedTime": "2026-10-13T15:18:02.000Z",
+         "webViewLink": "https://drive.google.com/file/d/1ZbWg1d9va1b35fhzMoMaWY3HP-PygnIN/view?usp=drivesdk"
+        },
+        {
+         "id": "1XBqy-WASiW06izpC8hNYPtpqhQEi9jQ5",
+         "name": "English Pupil’s Book - Grade 5.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 37040735,
+         "modifiedTime": "2026-10-13T15:18:01.041Z",
+         "webViewLink": "https://drive.google.com/file/d/1XBqy-WASiW06izpC8hNYPtpqhQEi9jQ5/view?usp=drivesdk"
+        },
+        {
+         "id": "1duzX1batSTznso6aTtYUFcNEUKEtiRxr",
+         "name": "English Activity Book - Grade 5.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 72835874,
+         "modifiedTime": "2026-10-13T15:17:59.702Z",
+         "webViewLink": "https://drive.google.com/file/d/1duzX1batSTznso6aTtYUFcNEUKEtiRxr/view?usp=drivesdk"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "primary-grade-3",
+     "name": "الصف الرابع الابتدائي",
+     "drive_folder_id": "1sBLJjQfi0QB28pqqasybMvueR5kdlHS_",
+     "categories": [
+      {
+       "id": "primary-grade-3-cat-1",
+       "name": "الكتب الدراسية",
+       "drive_folder_id": "1sBLJjQfi0QB28pqqasybMvueR5kdlHS_",
+       "source_note": "ملفات مباشرة داخل مجلد الصف في Drive؛ لا توجد مجلدات فرعية لهذا الصف",
+       "items": [
+        {
+         "id": "1u4Jdxkw3Uvhi5dA7SjzmblPQwr1BpYaI",
+         "name": "اللغة العربية - رابع ابتدائي.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 4133523,
+         "modifiedTime": "2026-10-13T15:09:48.021Z",
+         "webViewLink": "https://drive.google.com/file/d/1u4Jdxkw3Uvhi5dA7SjzmblPQwr1BpYaI/view?usp=drivesdk"
+        },
+        {
+         "id": "1sTpbQRuBdDJ22kje83YP80P1d0Ak5f2w",
+         "name": "التربية الإسلامية - رابع ابتدائي.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 7599671,
+         "modifiedTime": "2026-10-13T15:09:47.758Z",
+         "webViewLink": "https://drive.google.com/file/d/1sTpbQRuBdDJ22kje83YP80P1d0Ak5f2w/view?usp=drivesdk"
+        },
+        {
+         "id": "1TLcG1Jlyd382LmpP0GhhZ3Eql2z5Xdfy",
+         "name": "التربية الفنية - رابع ابتدائي.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 19051318,
+         "modifiedTime": "2026-10-13T15:09:47.327Z",
+         "webViewLink": "https://drive.google.com/file/d/1TLcG1Jlyd382LmpP0GhhZ3Eql2z5Xdfy/view?usp=drivesdk"
+        },
+        {
+         "id": "1PIbf9l-euHFG16hlhHyIJ_exh8_pIT7k",
+         "name": "تكنولوجيا معلومات - رابع ابتدائي.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 24181685,
+         "modifiedTime": "2026-10-13T15:09:46.904Z",
+         "webViewLink": "https://drive.google.com/file/d/1PIbf9l-euHFG16hlhHyIJ_exh8_pIT7k/view?usp=drivesdk"
+        },
+        {
+         "id": "1RMhaAnVB-H2oJN1YhQChU1bTcfQUtzE9",
+         "name": "الرياضيات - رابع ابتدائي.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 8789814,
+         "modifiedTime": "2026-10-13T15:09:46.367Z",
+         "webViewLink": "https://drive.google.com/file/d/1RMhaAnVB-H2oJN1YhQChU1bTcfQUtzE9/view?usp=drivesdk"
+        },
+        {
+         "id": "1nZpD8Rr-s86wNPSU7QQuWIpQ8LtJbceg",
+         "name": "العلوم الطبيعية - رابع ابتدائي.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 23042366,
+         "modifiedTime": "2026-10-13T15:09:45.958Z",
+         "webViewLink": "https://drive.google.com/file/d/1nZpD8Rr-s86wNPSU7QQuWIpQ8LtJbceg/view?usp=drivesdk"
+        },
+        {
+         "id": "1Ug_PyRNkbutrKHANk3fL9Jp_8cUqrtRv",
+         "name": "English Activity Book - Grade 4.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 34774691,
+         "modifiedTime": "2026-10-13T15:09:45.408Z",
+         "webViewLink": "https://drive.google.com/file/d/1Ug_PyRNkbutrKHANk3fL9Jp_8cUqrtRv/view?usp=drivesdk"
+        },
+        {
+         "id": "1hQsLEJ7kwvNahqe5kvx08hkTqTM6uu8I",
+         "name": "English Pupil’s Book - Grade 4.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 14077725,
+         "modifiedTime": "2026-10-13T15:09:44.540Z",
+         "webViewLink": "https://drive.google.com/file/d/1hQsLEJ7kwvNahqe5kvx08hkTqTM6uu8I/view?usp=drivesdk"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "primary-grade-4",
+     "name": "الصف الثالث الابتدائي",
+     "drive_folder_id": "1CBr4XeSmACw6u5sBBgh_ARtHLcJUEK_c",
+     "categories": [
+      {
+       "id": "primary-grade-4-cat-1",
+       "name": "الكتب الدراسية",
+       "drive_folder_id": "1CBr4XeSmACw6u5sBBgh_ARtHLcJUEK_c",
+       "source_note": "ملفات مباشرة داخل مجلد الصف في Drive؛ لا توجد مجلدات فرعية لهذا الصف",
+       "items": [
+        {
+         "id": "1fmtPSPQOESb05gktJn1GKGfTGgcaNOJD",
+         "name": "التربية  الإسلامية - ثالث ابتدائي.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 3890657,
+         "modifiedTime": "2026-10-13T15:01:12.758Z",
+         "webViewLink": "https://drive.google.com/file/d/1fmtPSPQOESb05gktJn1GKGfTGgcaNOJD/view?usp=drivesdk"
+        },
+        {
+         "id": "1XBnAjyWBI6RsKNtiMqp-au0LxvmtP5tP",
+         "name": "العلوم - ثالث ابتدائي.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 15712316,
+         "modifiedTime": "2026-10-13T15:01:12.506Z",
+         "webViewLink": "https://drive.google.com/file/d/1XBnAjyWBI6RsKNtiMqp-au0LxvmtP5tP/view?usp=drivesdk"
+        },
+        {
+         "id": "17jbAqF14mYMI6oudeaUYcy8F_tU4JNOl",
+         "name": "الرياضيات - ثالث ابتدائي.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 29770602,
+         "modifiedTime": "2026-10-13T15:01:12.002Z",
+         "webViewLink": "https://drive.google.com/file/d/17jbAqF14mYMI6oudeaUYcy8F_tU4JNOl/view?usp=drivesdk"
+        },
+        {
+         "id": "1hPBtZ5viCRWAic0JoNGz1wbXdjql9P-S",
+         "name": "English Pupil’s Book - Grade 3.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 13803756,
+         "modifiedTime": "2026-10-13T15:01:11.373Z",
+         "webViewLink": "https://drive.google.com/file/d/1hPBtZ5viCRWAic0JoNGz1wbXdjql9P-S/view?usp=drivesdk"
+        },
+        {
+         "id": "1ACjYjLsZK0df73ezJZdMm8sV8qpBRYon",
+         "name": "اللغة العربية - ثالث ابتدائي.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 35160063,
+         "modifiedTime": "2026-10-13T15:01:10.974Z",
+         "webViewLink": "https://drive.google.com/file/d/1ACjYjLsZK0df73ezJZdMm8sV8qpBRYon/view?usp=drivesdk"
+        },
+        {
+         "id": "150thHvSxDdrwjYViyQbT10Xi-aQvF563",
+         "name": "English Activity Book - Grade 3.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 34734812,
+         "modifiedTime": "2026-10-13T15:01:10.192Z",
+         "webViewLink": "https://drive.google.com/file/d/150thHvSxDdrwjYViyQbT10Xi-aQvF563/view?usp=drivesdk"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "primary-grade-5",
+     "name": "الصف الثاني الابتدائي",
+     "drive_folder_id": "1QYfOAVSM6APfJzOoL8uidNk2EJhrpd2s",
+     "categories": [
+      {
+       "id": "primary-grade-5-cat-1",
+       "name": "الكتب الدراسية",
+       "drive_folder_id": "1QYfOAVSM6APfJzOoL8uidNk2EJhrpd2s",
+       "source_note": "ملفات مباشرة داخل مجلد الصف في Drive؛ لا توجد مجلدات فرعية لهذا الصف",
+       "items": [
+        {
+         "id": "15HXfA2bJ81gyb4u4QqnZO0olDl7qnj4R",
+         "name": "التربية الإسلامية - ثاني ابتدائي.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 4875228,
+         "modifiedTime": "2026-10-13T14:59:25.207Z",
+         "webViewLink": "https://drive.google.com/file/d/15HXfA2bJ81gyb4u4QqnZO0olDl7qnj4R/view?usp=drivesdk"
+        },
+        {
+         "id": "1SLAbEhcmqk_WqlxSE_0EFfcij9NtqjhE",
+         "name": "الرياضيات - ثاني ابتدائي.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 9243449,
+         "modifiedTime": "2026-10-13T14:59:24.792Z",
+         "webViewLink": "https://drive.google.com/file/d/1SLAbEhcmqk_WqlxSE_0EFfcij9NtqjhE/view?usp=drivesdk"
+        },
+        {
+         "id": "1lmVL8O2FsCJNrNWkFNF6LfyHXgyLWGOn",
+         "name": "SMILE Starter 2.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 14768182,
+         "modifiedTime": "2026-10-13T14:59:24.467Z",
+         "webViewLink": "https://drive.google.com/file/d/1lmVL8O2FsCJNrNWkFNF6LfyHXgyLWGOn/view?usp=drivesdk"
+        },
+        {
+         "id": "1KMuHJ7aALsKNC0QgNf1f7fFIhUYhpYxP",
+         "name": "اللغة العربية  - ثاني ابتدائي.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 45735463,
+         "modifiedTime": "2026-10-13T14:59:24.007Z",
+         "webViewLink": "https://drive.google.com/file/d/1KMuHJ7aALsKNC0QgNf1f7fFIhUYhpYxP/view?usp=drivesdk"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "primary-grade-6",
+     "name": "الصف الأول ابتدائي",
+     "drive_folder_id": "1xDuANmhs30w458jwoCIxsuRZ9v90m2RD",
+     "categories": [
+      {
+       "id": "primary-grade-6-cat-1",
+       "name": "الكتب الدراسية",
+       "drive_folder_id": "1xDuANmhs30w458jwoCIxsuRZ9v90m2RD",
+       "source_note": "ملفات مباشرة داخل مجلد الصف في Drive؛ لا توجد مجلدات فرعية لهذا الصف",
+       "items": [
+        {
+         "id": "1wZdG3NOZrgpvCv3w4i0H-BGjGAiY7OZr",
+         "name": "SMILE Starter 1.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 12601155,
+         "modifiedTime": "2026-10-13T14:57:32.004Z",
+         "webViewLink": "https://drive.google.com/file/d/1wZdG3NOZrgpvCv3w4i0H-BGjGAiY7OZr/view?usp=drivesdk"
+        },
+        {
+         "id": "1__O_54CyBx9ANeDAhZZpUzINRmwW_SNk",
+         "name": "اللغة العربية  - أول ابتدائي.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 15638850,
+         "modifiedTime": "2026-10-13T14:57:31.757Z",
+         "webViewLink": "https://drive.google.com/file/d/1__O_54CyBx9ANeDAhZZpUzINRmwW_SNk/view?usp=drivesdk"
+        },
+        {
+         "id": "1E46WmoJfWYgur8nu4IpOXP4sVYWSo-T7",
+         "name": "الرياضيات - أول ابتدائي.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 27292226,
+         "modifiedTime": "2026-10-13T14:57:31.466Z",
+         "webViewLink": "https://drive.google.com/file/d/1E46WmoJfWYgur8nu4IpOXP4sVYWSo-T7/view?usp=drivesdk"
+        },
+        {
+         "id": "1g41rWJZU8aamkvFI5OpyM5QcVMF39aay",
+         "name": "التربية الإسلامية - أول ابتدائي.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 7510958,
+         "modifiedTime": "2026-10-13T14:57:31.023Z",
+         "webViewLink": "https://drive.google.com/file/d/1g41rWJZU8aamkvFI5OpyM5QcVMF39aay/view?usp=drivesdk"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "middle",
+   "name": "المرحلة المتوسطة",
+   "drive_folder_id": "1EmFH9gfuh2PyYlJp9o7JVJ8Mml5KRgJ9",
+   "grades": [
+    {
+     "id": "middle-grade-1",
+     "name": "الصف الثالث متوسط",
+     "drive_folder_id": "1XBTpZSDynXIU2FGJtaj1ZebqiXq90vgI",
+     "categories": [
+      {
+       "id": "middle-grade-1-cat-1",
+       "name": "الكتب الدراسية",
+       "drive_folder_id": "1XBTpZSDynXIU2FGJtaj1ZebqiXq90vgI",
+       "source_note": "ملفات مباشرة داخل مجلد الصف في Drive؛ لا توجد مجلدات فرعية لهذا الصف",
+       "items": [
+        {
+         "id": "1P_UK4SfNeP9VAbmja3StbeNfwqZCtB2e",
+         "name": "الرياضيات - ثالث متوسط.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 7417776,
+         "modifiedTime": "2026-10-13T15:42:22.367Z",
+         "webViewLink": "https://drive.google.com/file/d/1P_UK4SfNeP9VAbmja3StbeNfwqZCtB2e/view?usp=drivesdk"
+        },
+        {
+         "id": "1fKGu4xsNp85939_MTEISACqCcWSe4j5w",
+         "name": "التاريخ - ثالث متوسط.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 13117070,
+         "modifiedTime": "2026-10-13T15:42:20.091Z",
+         "webViewLink": "https://drive.google.com/file/d/1fKGu4xsNp85939_MTEISACqCcWSe4j5w/view?usp=drivesdk"
+        },
+        {
+         "id": "1oPjUb5AS3wPGtc_C5DfrcpoGzZ-W4akE",
+         "name": "التربية الإسلامية - ثالث متوسط.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 11307643,
+         "modifiedTime": "2026-10-13T15:42:17.568Z",
+         "webViewLink": "https://drive.google.com/file/d/1oPjUb5AS3wPGtc_C5DfrcpoGzZ-W4akE/view?usp=drivesdk"
+        },
+        {
+         "id": "1OEBOmwEF8rcLU4FmDPnS02_NSBcaED2i",
+         "name": "تكنولوجيا معلومات - ثالث متوسط.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 10225235,
+         "modifiedTime": "2026-10-13T15:42:14.972Z",
+         "webViewLink": "https://drive.google.com/file/d/1OEBOmwEF8rcLU4FmDPnS02_NSBcaED2i/view?usp=drivesdk"
+        },
+        {
+         "id": "1WgudH8VaLPM45tHOxHP7zW7mhFxbShn8",
+         "name": "الجغرافيا - ثالث متوسط.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 13733766,
+         "modifiedTime": "2026-10-13T15:42:11.752Z",
+         "webViewLink": "https://drive.google.com/file/d/1WgudH8VaLPM45tHOxHP7zW7mhFxbShn8/view?usp=drivesdk"
+        },
+        {
+         "id": "1e8iGVNgZ_pGP80UfnRsZFTyoc4_AjNmf",
+         "name": "التربية التقنية - ثالث متوسط.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 26886132,
+         "modifiedTime": "2026-10-13T15:42:08.722Z",
+         "webViewLink": "https://drive.google.com/file/d/1e8iGVNgZ_pGP80UfnRsZFTyoc4_AjNmf/view?usp=drivesdk"
+        },
+        {
+         "id": "1OhwUqXd-2TTWCicom_Spjdv5PhGwVxHc",
+         "name": "English Pupil’s Book 9.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 20870097,
+         "modifiedTime": "2026-10-13T15:42:03.275Z",
+         "webViewLink": "https://drive.google.com/file/d/1OhwUqXd-2TTWCicom_Spjdv5PhGwVxHc/view?usp=drivesdk"
+        },
+        {
+         "id": "11c8ror2pIbvBhCfgbFYGkTRgE53BGkLC",
+         "name": "اللغة العربية - ثالث متوسط.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 13728031,
+         "modifiedTime": "2026-10-13T15:42:01.274Z",
+         "webViewLink": "https://drive.google.com/file/d/11c8ror2pIbvBhCfgbFYGkTRgE53BGkLC/view?usp=drivesdk"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "middle-grade-2",
+     "name": "الصف الثاني متوسط",
+     "drive_folder_id": "1vcQFXscOSQrvkLO2eVfqlvdKpi85y4T3",
+     "categories": [
+      {
+       "id": "middle-grade-2-cat-1",
+       "name": "الكتب الدراسية",
+       "drive_folder_id": "1vcQFXscOSQrvkLO2eVfqlvdKpi85y4T3",
+       "source_note": "ملفات مباشرة داخل مجلد الصف في Drive؛ لا توجد مجلدات فرعية لهذا الصف",
+       "items": [
+        {
+         "id": "1DA73N-f4Y42tnf-_aBaC6INhz5X8NDul",
+         "name": "التربية الإسلامية - ثاني متوسط.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 8682926,
+         "modifiedTime": "2026-10-13T15:40:00.853Z",
+         "webViewLink": "https://drive.google.com/file/d/1DA73N-f4Y42tnf-_aBaC6INhz5X8NDul/view?usp=drivesdk"
+        },
+        {
+         "id": "16F1ronnzzQZ-DLgZW0LCa3rsEVgAF3ch",
+         "name": "الرياضيات - ثاني متوسط.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 7448105,
+         "modifiedTime": "2026-10-13T15:39:59.269Z",
+         "webViewLink": "https://drive.google.com/file/d/16F1ronnzzQZ-DLgZW0LCa3rsEVgAF3ch/view?usp=drivesdk"
+        },
+        {
+         "id": "1KHpfO1d6tkS-9AhssmTFFe_OhOowd8H5",
+         "name": "التربية التقنية - ثاني متوسط.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 6413021,
+         "modifiedTime": "2026-10-13T15:39:57.546Z",
+         "webViewLink": "https://drive.google.com/file/d/1KHpfO1d6tkS-9AhssmTFFe_OhOowd8H5/view?usp=drivesdk"
+        },
+        {
+         "id": "1WzvJec3Y2fthnBJQAKnbruAXej-OTOoS",
+         "name": "الجغرافيا - ثاني متوسط.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 12968989,
+         "modifiedTime": "2026-10-13T15:39:56.000Z",
+         "webViewLink": "https://drive.google.com/file/d/1WzvJec3Y2fthnBJQAKnbruAXej-OTOoS/view?usp=drivesdk"
+        },
+        {
+         "id": "1heD74h7bXZ6GU1cbIF4Le_AgYWFr7DzH",
+         "name": "التاريخ - ثاني متوسط.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 10406901,
+         "modifiedTime": "2026-10-13T15:39:54.327Z",
+         "webViewLink": "https://drive.google.com/file/d/1heD74h7bXZ6GU1cbIF4Le_AgYWFr7DzH/view?usp=drivesdk"
+        },
+        {
+         "id": "1sxMtVOc85WsSG-xvRNqcNnuBpfS2BpLZ",
+         "name": "العلوم الطبيعية - ثاني متوسط.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 11324440,
+         "modifiedTime": "2026-10-13T15:39:52.335Z",
+         "webViewLink": "https://drive.google.com/file/d/1sxMtVOc85WsSG-xvRNqcNnuBpfS2BpLZ/view?usp=drivesdk"
+        },
+        {
+         "id": "1_vyBAQY8YjWNvAMNK5k8F5hsk-X95kYr",
+         "name": "English Pupil’s Book 8 (1).pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 39820140,
+         "modifiedTime": "2026-10-13T15:39:49.381Z",
+         "webViewLink": "https://drive.google.com/file/d/1_vyBAQY8YjWNvAMNK5k8F5hsk-X95kYr/view?usp=drivesdk"
+        },
+        {
+         "id": "1AeJdaIVJJnW23KqJtyFNolVxp3qzqTNL",
+         "name": "English Activity Book 8 (1).pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 14356306,
+         "modifiedTime": "2026-10-13T15:39:46.880Z",
+         "webViewLink": "https://drive.google.com/file/d/1AeJdaIVJJnW23KqJtyFNolVxp3qzqTNL/view?usp=drivesdk"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "middle-grade-3",
+     "name": "الصف الاول متوسط",
+     "drive_folder_id": "1s2I14DO2exSwlXh4lznfprXkpbEomTP-",
+     "categories": [
+      {
+       "id": "middle-grade-3-cat-1",
+       "name": "الكتب الدراسية",
+       "drive_folder_id": "1s2I14DO2exSwlXh4lznfprXkpbEomTP-",
+       "source_note": "ملفات مباشرة داخل مجلد الصف في Drive؛ لا توجد مجلدات فرعية لهذا الصف",
+       "items": [
+        {
+         "id": "1X_hRpRAjOZ90kqoZal6t2WMbsr4j2OGm",
+         "name": "الرياضيات - أول متوسط.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 9417532,
+         "modifiedTime": "2026-10-13T15:37:01.213Z",
+         "webViewLink": "https://drive.google.com/file/d/1X_hRpRAjOZ90kqoZal6t2WMbsr4j2OGm/view?usp=drivesdk"
+        },
+        {
+         "id": "1ft-CbVAZUCXS2XxgfmGADiDLkyLU1hHz",
+         "name": "التاريخ - أول متوسط.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 6323044,
+         "modifiedTime": "2026-10-13T15:36:59.887Z",
+         "webViewLink": "https://drive.google.com/file/d/1ft-CbVAZUCXS2XxgfmGADiDLkyLU1hHz/view?usp=drivesdk"
+        },
+        {
+         "id": "1BzfF3zA_GhIkF29491RP732gpPBC6UP1",
+         "name": "التربية الإسلامية - أول متوسط.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 12309518,
+         "modifiedTime": "2026-10-13T15:36:58.531Z",
+         "webViewLink": "https://drive.google.com/file/d/1BzfF3zA_GhIkF29491RP732gpPBC6UP1/view?usp=drivesdk"
+        },
+        {
+         "id": "1wCA6ZShn3JJ4H2z-_IsmhseX-BLHaK5d",
+         "name": "تكنولوجيا معلومات - أول متوسط.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 8002598,
+         "modifiedTime": "2026-10-13T15:36:57.193Z",
+         "webViewLink": "https://drive.google.com/file/d/1wCA6ZShn3JJ4H2z-_IsmhseX-BLHaK5d/view?usp=drivesdk"
+        },
+        {
+         "id": "1ROzG7P5eWrUwD2jUBkP6JaT9TovDMb93",
+         "name": "اللغة العربية - أول متوسط.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 2705405,
+         "modifiedTime": "2026-10-13T15:36:55.732Z",
+         "webViewLink": "https://drive.google.com/file/d/1ROzG7P5eWrUwD2jUBkP6JaT9TovDMb93/view?usp=drivesdk"
+        },
+        {
+         "id": "1zsBEaIUJ1MkX9sENUiHs0NUjA5W2kut-",
+         "name": "العلوم الطبيعية - أول متوسط.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 9313165,
+         "modifiedTime": "2026-10-13T15:36:54.478Z",
+         "webViewLink": "https://drive.google.com/file/d/1zsBEaIUJ1MkX9sENUiHs0NUjA5W2kut-/view?usp=drivesdk"
+        },
+        {
+         "id": "1wypRnmbpUMKGsiBIGLCJP9Z6zDxdXhSV",
+         "name": "الجغرافيا - أول متوسط.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 18445877,
+         "modifiedTime": "2026-10-13T15:36:53.170Z",
+         "webViewLink": "https://drive.google.com/file/d/1wypRnmbpUMKGsiBIGLCJP9Z6zDxdXhSV/view?usp=drivesdk"
+        },
+        {
+         "id": "1paB7gg-9_yybDHHBIe43hTr7CXg9X9IX",
+         "name": "English Pupil’s Book 7.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 54248259,
+         "modifiedTime": "2026-10-13T15:36:51.890Z",
+         "webViewLink": "https://drive.google.com/file/d/1paB7gg-9_yybDHHBIe43hTr7CXg9X9IX/view?usp=drivesdk"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "secondary",
+   "name": "المرحلة الثانوية",
+   "drive_folder_id": "13Yhl7YLMZF_0AAISNKhX8uQCxuUyEjhg",
+   "grades": [
+    {
+     "id": "secondary-grade-1",
+     "name": "الصف الثالث ثانوي",
+     "drive_folder_id": "1icQnbRScDSmmIRTF-VL9C9T7__ebxL2m",
+     "categories": [
+      {
+       "id": "secondary-grade-1-cat-1",
+       "name": "المُريـحات",
+       "drive_folder_id": "1YRRy_xSlclywk-zHRRuvTYzj4S-WspTt",
+       "items": [
+        {
+         "id": "1mqacqLaJEVmoGf91FAPxLAeLy1J22ijx",
+         "name": "قسم علمي",
+         "kind": "folder",
+         "mimeType": "application/vnd.google-apps.folder",
+         "modifiedTime": "2026-10-26T00:49:18.045Z",
+         "webViewLink": "https://drive.google.com/drive/folders/1mqacqLaJEVmoGf91FAPxLAeLy1J22ijx",
+         "total_children": 7,
+         "children": [
+          {
+           "id": "1OIxZdCGJrXZCD5aDKi93Uvc5GwHhmOda",
+           "name": "مريح الحاسوب.pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 24923507,
+           "modifiedTime": "2026-10-26T01:13:58.052Z",
+           "webViewLink": "https://drive.google.com/file/d/1OIxZdCGJrXZCD5aDKi93Uvc5GwHhmOda/view?usp=drivesdk"
+          },
+          {
+           "id": "1LR70ulrrbAQMbWAqxwHEeAs_4Hv81sEn",
+           "name": "مريح الفيزياء 22_23.pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 35073770,
+           "modifiedTime": "2026-10-26T00:57:14.180Z",
+           "webViewLink": "https://drive.google.com/file/d/1LR70ulrrbAQMbWAqxwHEeAs_4Hv81sEn/view?usp=drivesdk"
+          },
+          {
+           "id": "1c7eRum4xD8xP4wxqnrjY1WWwgSUh1TBU",
+           "name": "مريح هندسية(sudanlibrary1@).pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 59662400,
+           "modifiedTime": "2026-10-26T00:57:04.725Z",
+           "webViewLink": "https://drive.google.com/file/d/1c7eRum4xD8xP4wxqnrjY1WWwgSUh1TBU/view?usp=drivesdk"
+          },
+          {
+           "id": "1GilYY431BH1xL9DH7eP-GOpKlrhGZq3M",
+           "name": "المريح_في_الرياضيات_المتحصصة_2_Batch_Compress_1 (1).pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 25706129,
+           "modifiedTime": "2026-10-26T00:56:55.677Z",
+           "webViewLink": "https://drive.google.com/file/d/1GilYY431BH1xL9DH7eP-GOpKlrhGZq3M/view?usp=drivesdk"
+          },
+          {
+           "id": "1xHpDnHO28LxpdvcIwtaxgouY4EdJvjuz",
+           "name": "المريح في الرياضيات المتخصصة1 (1).pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 24001513,
+           "modifiedTime": "2026-10-26T00:56:46.816Z",
+           "webViewLink": "https://drive.google.com/file/d/1xHpDnHO28LxpdvcIwtaxgouY4EdJvjuz/view?usp=drivesdk"
+          },
+          {
+           "id": "14MzN4Re6idP7kZxQTe-Rt28EcfjPFJe1",
+           "name": "مريح الكيمياء22_23 .pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 45028603,
+           "modifiedTime": "2026-10-26T00:56:37.052Z",
+           "webViewLink": "https://drive.google.com/file/d/14MzN4Re6idP7kZxQTe-Rt28EcfjPFJe1/view?usp=drivesdk"
+          },
+          {
+           "id": "1_B0DIuF7oVtKIrpXiPeA4eFJZG76Rz60",
+           "name": "الاحياء من المريح_Batch Compress.pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 24398323,
+           "modifiedTime": "2026-10-26T00:56:15.047Z",
+           "webViewLink": "https://drive.google.com/file/d/1_B0DIuF7oVtKIrpXiPeA4eFJZG76Rz60/view?usp=drivesdk"
+          }
+         ]
+        },
+        {
+         "id": "1cLjJKrkbiWdMmSUgsqrXIL9emtzzl1or",
+         "name": "قسم أدبي",
+         "kind": "folder",
+         "mimeType": "application/vnd.google-apps.folder",
+         "modifiedTime": "2026-10-26T00:49:09.850Z",
+         "webViewLink": "https://drive.google.com/drive/folders/1cLjJKrkbiWdMmSUgsqrXIL9emtzzl1or",
+         "total_children": 4,
+         "children": [
+          {
+           "id": "1_xL3FgVFr_NBgD7epc0tWyomaTZwjUw5",
+           "name": "رياضيات اساسيه22_23 كامل.pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 31121604,
+           "modifiedTime": "2026-10-26T00:53:16.243Z",
+           "webViewLink": "https://drive.google.com/file/d/1_xL3FgVFr_NBgD7epc0tWyomaTZwjUw5/view?usp=drivesdk"
+          },
+          {
+           "id": "1kR3d6iUv51Mtz_wat1PMz3h2Hzlp22Eu",
+           "name": "مريح التاريخ .pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 15379593,
+           "modifiedTime": "2026-10-26T00:52:59.273Z",
+           "webViewLink": "https://drive.google.com/file/d/1kR3d6iUv51Mtz_wat1PMz3h2Hzlp22Eu/view?usp=drivesdk"
+          },
+          {
+           "id": "1yqPbn5NmfVYoZV6UNjNpbVCuW62N0T_S",
+           "name": "مريح دراسات إسلامية22_23.pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 17395571,
+           "modifiedTime": "2026-10-26T00:52:54.218Z",
+           "webViewLink": "https://drive.google.com/file/d/1yqPbn5NmfVYoZV6UNjNpbVCuW62N0T_S/view?usp=drivesdk"
+          },
+          {
+           "id": "1geuYQfXUpNwzVmCH3zEB7MVcDhHzTDGv",
+           "name": "مريح الجغرافيا .pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 35371989,
+           "modifiedTime": "2026-10-26T00:52:42.069Z",
+           "webViewLink": "https://drive.google.com/file/d/1geuYQfXUpNwzVmCH3zEB7MVcDhHzTDGv/view?usp=drivesdk"
+          }
+         ]
+        },
+        {
+         "id": "1kRafWoc8nPWhOXynjPKvXzo9BEtLWajn",
+         "name": "المواد الأساسية",
+         "kind": "folder",
+         "mimeType": "application/vnd.google-apps.folder",
+         "modifiedTime": "2026-10-26T00:48:54.471Z",
+         "webViewLink": "https://drive.google.com/drive/folders/1kRafWoc8nPWhOXynjPKvXzo9BEtLWajn",
+         "total_children": 3,
+         "children": [
+          {
+           "id": "1d8ynbkpsV2EG9eSvHSjr2y-Nlk4AfuJk",
+           "name": "المريح_في_إمتحانات_اللغة_الإنجليزية_compressed.pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 18808680,
+           "modifiedTime": "2026-10-26T00:50:41.928Z",
+           "webViewLink": "https://drive.google.com/file/d/1d8ynbkpsV2EG9eSvHSjr2y-Nlk4AfuJk/view?usp=drivesdk"
+          },
+          {
+           "id": "1CQ91b3YR_P5UKx8mlGVdUjf2H0JDY3Vz",
+           "name": "مريح العربي كامل.pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 26099749,
+           "modifiedTime": "2026-10-26T00:50:36.401Z",
+           "webViewLink": "https://drive.google.com/file/d/1CQ91b3YR_P5UKx8mlGVdUjf2H0JDY3Vz/view?usp=drivesdk"
+          },
+          {
+           "id": "1fRPOC8kt_RXgrZMI0eV7EimkqlIq9LaI",
+           "name": "مريح الاسلامية.pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 29691959,
+           "modifiedTime": "2026-10-26T00:50:29.476Z",
+           "webViewLink": "https://drive.google.com/file/d/1fRPOC8kt_RXgrZMI0eV7EimkqlIq9LaI/view?usp=drivesdk"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "secondary-grade-1-cat-2",
+       "name": "المذكرات",
+       "drive_folder_id": "1rNxuRbnKRfS9e225wcTMql3vRc3888oZ",
+       "items": [
+        {
+         "id": "19OVjcckvLG7AkVX5Typ6bCY7wXKtQ5n0",
+         "name": "قسم أدبي",
+         "kind": "folder",
+         "mimeType": "application/vnd.google-apps.folder",
+         "modifiedTime": "2026-10-19T03:26:42.511Z",
+         "webViewLink": "https://drive.google.com/drive/folders/19OVjcckvLG7AkVX5Typ6bCY7wXKtQ5n0",
+         "total_children": 0,
+         "children": []
+        },
+        {
+         "id": "1erj4Yuk0nL9AbYtXRKulJE0-wYbFKhG4",
+         "name": "قسم علمي",
+         "kind": "folder",
+         "mimeType": "application/vnd.google-apps.folder",
+         "modifiedTime": "2026-10-19T03:26:29.527Z",
+         "webViewLink": "https://drive.google.com/drive/folders/1erj4Yuk0nL9AbYtXRKulJE0-wYbFKhG4",
+         "total_children": 0,
+         "children": []
+        },
+        {
+         "id": "1mokZhYZRJOQRhPrWJai1uf6EmfW92M1e",
+         "name": "المواد الأساسية",
+         "kind": "folder",
+         "mimeType": "application/vnd.google-apps.folder",
+         "modifiedTime": "2026-10-19T03:25:51.979Z",
+         "webViewLink": "https://drive.google.com/drive/folders/1mokZhYZRJOQRhPrWJai1uf6EmfW92M1e",
+         "total_children": 20,
+         "children": [
+          {
+           "id": "1obKUTbo6cnVmgrSAUqxS9M0E_1hKQfzV",
+           "name": "‎⁨مذكرة_الامتحان_في_اللغة_الإنجليزية⁩.pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 31521004,
+           "modifiedTime": "2026-10-19T03:33:37.595Z",
+           "webViewLink": "https://drive.google.com/file/d/1obKUTbo6cnVmgrSAUqxS9M0E_1hKQfzV/view?usp=drivesdk"
+          },
+          {
+           "id": "1PLOJGX31HwyN7OuE_Ld1Lu_2ApG_plAZ",
+           "name": "كجنة فــي اللغة الانجليزية (3).pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 93066316,
+           "modifiedTime": "2026-10-19T03:33:26.636Z",
+           "webViewLink": "https://drive.google.com/file/d/1PLOJGX31HwyN7OuE_Ld1Lu_2ApG_plAZ/view?usp=drivesdk"
+          },
+          {
+           "id": "1sQvylf2jJ4I9ibHYCvQ9NBDgFBBlGqY6",
+           "name": "00000135-قواعد_انجليزي_كامل.pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 4461540,
+           "modifiedTime": "2026-10-19T03:33:17.331Z",
+           "webViewLink": "https://drive.google.com/file/d/1sQvylf2jJ4I9ibHYCvQ9NBDgFBBlGqY6/view?usp=drivesdk"
+          },
+          {
+           "id": "1dO0cljdB9OJN3iMoDtXUZ8WZKz6inxdo",
+           "name": "اسئله انجليزي هامه.pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 630492,
+           "modifiedTime": "2026-10-19T03:33:09.989Z",
+           "webViewLink": "https://drive.google.com/file/d/1dO0cljdB9OJN3iMoDtXUZ8WZKz6inxdo/view?usp=drivesdk"
+          },
+          {
+           "id": "1RZaRC98AfGHK5bAw2hAbJpRtDyqpiaVE",
+           "name": "مذكرة_العرندس_في_البلاغة_أ_أبوآيات.pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 37203758,
+           "modifiedTime": "2026-10-19T03:31:49.326Z",
+           "webViewLink": "https://drive.google.com/file/d/1RZaRC98AfGHK5bAw2hAbJpRtDyqpiaVE/view?usp=drivesdk"
+          },
+          {
+           "id": "1ic0CgkPBlj5I_0VVets1AQuDVGbFWohq",
+           "name": "مذكرة العرندس في الأدب أ.أبوآيات.pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 29177843,
+           "modifiedTime": "2026-10-19T03:31:39.021Z",
+           "webViewLink": "https://drive.google.com/file/d/1ic0CgkPBlj5I_0VVets1AQuDVGbFWohq/view?usp=drivesdk"
+          },
+          {
+           "id": "1ZwNp133YpcnkPxoRBuu99Pcv8YjBz6eH",
+           "name": "مذكرة العرندس في القواعد أبوآيات.pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 22622578,
+           "modifiedTime": "2026-10-19T03:31:24.306Z",
+           "webViewLink": "https://drive.google.com/file/d/1ZwNp133YpcnkPxoRBuu99Pcv8YjBz6eH/view?usp=drivesdk"
+          },
+          {
+           "id": "18avcFljx8A4moi3BkiOaT3Tu3GDhVsu7",
+           "name": "مذكرة الكشاف في الأدب د.أمجد فتحي.pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 5387622,
+           "modifiedTime": "2026-10-19T03:30:53.965Z",
+           "webViewLink": "https://drive.google.com/file/d/18avcFljx8A4moi3BkiOaT3Tu3GDhVsu7/view?usp=drivesdk"
+          },
+          {
+           "id": "1e425JOhnvFS8qB063qnpu-TXaC-NoFKw",
+           "name": "الكشاف قواعد نحو_compressed.pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 18947481,
+           "modifiedTime": "2026-10-19T03:30:46.842Z",
+           "webViewLink": "https://drive.google.com/file/d/1e425JOhnvFS8qB063qnpu-TXaC-NoFKw/view?usp=drivesdk"
+          },
+          {
+           "id": "1BYDO5zoUBjCXtSFkGCI6A5gZmnyVhhvi",
+           "name": "بلاغه.مذكره.الكشاف.pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 61884019,
+           "modifiedTime": "2026-10-19T03:30:38.841Z",
+           "webViewLink": "https://drive.google.com/file/d/1BYDO5zoUBjCXtSFkGCI6A5gZmnyVhhvi/view?usp=drivesdk"
+          },
+          {
+           "id": "1zdDZ4p-S7ikf85ktz6Ot4xHaAm_aHkAI",
+           "name": "الشافعي علم المعاني.pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 8380248,
+           "modifiedTime": "2026-10-19T03:30:31.175Z",
+           "webViewLink": "https://drive.google.com/file/d/1zdDZ4p-S7ikf85ktz6Ot4xHaAm_aHkAI/view?usp=drivesdk"
+          },
+          {
+           "id": "1pO1v584dNjUaROCqM8VhWTsrs-Fy2J9t",
+           "name": "علم اللبديع الشافعي pdf.pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 10538875,
+           "modifiedTime": "2026-10-19T03:30:22.230Z",
+           "webViewLink": "https://drive.google.com/file/d/1pO1v584dNjUaROCqM8VhWTsrs-Fy2J9t/view?usp=drivesdk"
+          },
+          {
+           "id": "1_F4H7ZBPeRq_rCqi6JYd2ifktfXItBLX",
+           "name": "علم البيان الشافعي.pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 4985133,
+           "modifiedTime": "2026-10-19T03:30:14.887Z",
+           "webViewLink": "https://drive.google.com/file/d/1_F4H7ZBPeRq_rCqi6JYd2ifktfXItBLX/view?usp=drivesdk"
+          },
+          {
+           "id": "1ARNBY7fR2qsm8XNa9awMuXgEQCFsqiaE",
+           "name": "الاعجاز العلمي.pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 1112481,
+           "modifiedTime": "2026-10-19T03:27:52.624Z",
+           "webViewLink": "https://drive.google.com/file/d/1ARNBY7fR2qsm8XNa9awMuXgEQCFsqiaE/view?usp=drivesdk"
+          },
+          {
+           "id": "14J6uC34eB7WaoB0EjKljifU1VHkr_f8W",
+           "name": "الإنسانية_الوسطية_الغلو_٠٢١٥١٣.pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 397683,
+           "modifiedTime": "2026-10-19T03:27:46.274Z",
+           "webViewLink": "https://drive.google.com/file/d/14J6uC34eB7WaoB0EjKljifU1VHkr_f8W/view?usp=drivesdk"
+          },
+          {
+           "id": "1ELGmn6otlIu9ns74LnigPfShLOKjQS3V",
+           "name": "احكام المدود.pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 4272613,
+           "modifiedTime": "2026-10-19T03:27:38.926Z",
+           "webViewLink": "https://drive.google.com/file/d/1ELGmn6otlIu9ns74LnigPfShLOKjQS3V/view?usp=drivesdk"
+          },
+          {
+           "id": "1i05BeRbhug-IZxjbckDmjuhhoZ-dHF10",
+           "name": "احكام النسل.pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 753346,
+           "modifiedTime": "2026-10-19T03:27:32.220Z",
+           "webViewLink": "https://drive.google.com/file/d/1i05BeRbhug-IZxjbckDmjuhhoZ-dHF10/view?usp=drivesdk"
+          },
+          {
+           "id": "1hDE2fPWBNzBwA7KL_woxh8GKqcAmxRTZ",
+           "name": "مذكرة سورة النور آيات المواريث.pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 2302621,
+           "modifiedTime": "2026-10-19T03:27:24.978Z",
+           "webViewLink": "https://drive.google.com/file/d/1hDE2fPWBNzBwA7KL_woxh8GKqcAmxRTZ/view?usp=drivesdk"
+          },
+          {
+           "id": "13_FdV6sys8E8s6CjzbGHB1R-lwmQQT3c",
+           "name": "مذكرة_الشامل_في_التربية_الإسلامية.pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 17166439,
+           "modifiedTime": "2026-10-19T03:27:15.954Z",
+           "webViewLink": "https://drive.google.com/file/d/13_FdV6sys8E8s6CjzbGHB1R-lwmQQT3c/view?usp=drivesdk"
+          },
+          {
+           "id": "1ikmQ2cphNVJGC-nULKbKp6ybyuS84xMp",
+           "name": "مذكرة_المدونة_في_التربية_الإسلامية_أ_عوض_بلالcompressed.pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 15024781,
+           "modifiedTime": "2026-10-19T03:27:07.625Z",
+           "webViewLink": "https://drive.google.com/file/d/1ikmQ2cphNVJGC-nULKbKp6ybyuS84xMp/view?usp=drivesdk"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "secondary-grade-1-cat-3",
+       "name": "الامتحانات السابقة",
+       "drive_folder_id": "1L8mA8_N4dBZTeifYhDfQi75muTBdne-1",
+       "items": [
+        {
+         "id": "1-XZCcH_WLwgJESGKmuwtGAEaC5ThXrrq",
+         "name": "امتحانات القسم الادبي",
+         "kind": "folder",
+         "mimeType": "application/vnd.google-apps.folder",
+         "modifiedTime": "2026-10-18T16:35:24.862Z",
+         "webViewLink": "https://drive.google.com/drive/folders/1-XZCcH_WLwgJESGKmuwtGAEaC5ThXrrq",
+         "total_children": 6,
+         "children": [
+          {
+           "id": "1-dUY4x_mjNp7CLE9gB36YAzL9YV7dXCJ",
+           "name": "اداب لغه انكليزية",
+           "kind": "folder",
+           "mimeType": "application/vnd.google-apps.folder",
+           "modifiedTime": "2026-10-23T02:50:21.018Z",
+           "webViewLink": "https://drive.google.com/drive/folders/1-dUY4x_mjNp7CLE9gB36YAzL9YV7dXCJ",
+           "total_children": 0,
+           "children": []
+          },
+          {
+           "id": "1WTewCWC_ntgnh29v86b1TCoaw-SdAC_A",
+           "name": "الفنون والتصميم",
+           "kind": "folder",
+           "mimeType": "application/vnd.google-apps.folder",
+           "modifiedTime": "2026-10-23T02:48:11.583Z",
+           "webViewLink": "https://drive.google.com/drive/folders/1WTewCWC_ntgnh29v86b1TCoaw-SdAC_A",
+           "total_children": 9,
+           "children": [
+            {
+             "id": "16bQl1IrUuKwi3u-kwHhJodF-H1eq7U3i",
+             "name": "إمتحان الفنون والتصميم 2024.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 773910,
+             "modifiedTime": "2026-10-23T02:57:25.335Z",
+             "webViewLink": "https://drive.google.com/file/d/16bQl1IrUuKwi3u-kwHhJodF-H1eq7U3i/view?usp=drivesdk"
+            },
+            {
+             "id": "1Qx3RXybz6fwK0Yn_Js_bKGjfleKiNf8m",
+             "name": "إمتحان الفنون والتصميم 2021.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1513676,
+             "modifiedTime": "2026-10-23T02:57:12.694Z",
+             "webViewLink": "https://drive.google.com/file/d/1Qx3RXybz6fwK0Yn_Js_bKGjfleKiNf8m/view?usp=drivesdk"
+            },
+            {
+             "id": "1--WRsoBkCUqKdvXkcGod0bWC28il_JnF",
+             "name": "إمتحان الفنون والتصميم 2020.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1997435,
+             "modifiedTime": "2026-10-23T02:57:06.662Z",
+             "webViewLink": "https://drive.google.com/file/d/1--WRsoBkCUqKdvXkcGod0bWC28il_JnF/view?usp=drivesdk"
+            },
+            {
+             "id": "1gp-45JSDinthztWKSlXNGScty5-OQ5T4",
+             "name": "إمتحان الفنون والتصميم 2010.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 534645,
+             "modifiedTime": "2026-10-23T02:56:54.147Z",
+             "webViewLink": "https://drive.google.com/file/d/1gp-45JSDinthztWKSlXNGScty5-OQ5T4/view?usp=drivesdk"
+            },
+            {
+             "id": "12-w24W23LJgFIPv98Iv5h2XV-QnJ1q5I",
+             "name": "إمتحان الفنون والتصميم 2009.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 547309,
+             "modifiedTime": "2026-10-23T02:56:48.634Z",
+             "webViewLink": "https://drive.google.com/file/d/12-w24W23LJgFIPv98Iv5h2XV-QnJ1q5I/view?usp=drivesdk"
+            },
+            {
+             "id": "1EUXrE5tMkaQB3bHj3zu8zxTqKF5QQPBV",
+             "name": "إمتحان الفنون والتصميم 2008.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 412641,
+             "modifiedTime": "2026-10-23T02:56:41.712Z",
+             "webViewLink": "https://drive.google.com/file/d/1EUXrE5tMkaQB3bHj3zu8zxTqKF5QQPBV/view?usp=drivesdk"
+            },
+            {
+             "id": "1MSWmD5BH3tT9luJo2jZGnF7fQFcCNGb1",
+             "name": "إمتحان الفنون والتصميم 2007.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 911222,
+             "modifiedTime": "2026-10-23T02:56:34.813Z",
+             "webViewLink": "https://drive.google.com/file/d/1MSWmD5BH3tT9luJo2jZGnF7fQFcCNGb1/view?usp=drivesdk"
+            },
+            {
+             "id": "1WhbaQAPjxw85cmWOJouQX301gb_LEnpT",
+             "name": "إمتحان الفنون والتصميم 2006.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1004906,
+             "modifiedTime": "2026-10-23T02:56:28.171Z",
+             "webViewLink": "https://drive.google.com/file/d/1WhbaQAPjxw85cmWOJouQX301gb_LEnpT/view?usp=drivesdk"
+            },
+            {
+             "id": "1IXjEFGO5QQ82Ut9_1f4397Xogup8RTM3",
+             "name": "إمتحان الفنون والتصميم 2005.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 755861,
+             "modifiedTime": "2026-10-23T02:56:21.519Z",
+             "webViewLink": "https://drive.google.com/file/d/1IXjEFGO5QQ82Ut9_1f4397Xogup8RTM3/view?usp=drivesdk"
+            }
+           ]
+          },
+          {
+           "id": "1WH3pAZROGbpzca1qrgfHQuAW2qisY70b",
+           "name": "الرياضيات الأساسية",
+           "kind": "folder",
+           "mimeType": "application/vnd.google-apps.folder",
+           "modifiedTime": "2026-10-19T03:11:31.455Z",
+           "webViewLink": "https://drive.google.com/drive/folders/1WH3pAZROGbpzca1qrgfHQuAW2qisY70b",
+           "total_children": 10,
+           "children": [
+            {
+             "id": "16EGgYuP_HsbDbA9p5V8MfCkFxOtwl6B_",
+             "name": "إمتحان الرياضيات الأساسية 2024.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1690491,
+             "modifiedTime": "2026-10-23T02:43:36.654Z",
+             "webViewLink": "https://drive.google.com/file/d/16EGgYuP_HsbDbA9p5V8MfCkFxOtwl6B_/view?usp=drivesdk"
+            },
+            {
+             "id": "1E6anBcT5wq1OAciNm73HCCyBAek_zX54",
+             "name": "إمتحان الرياضيات الأساسية 2023.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 2021310,
+             "modifiedTime": "2026-10-23T02:43:31.738Z",
+             "webViewLink": "https://drive.google.com/file/d/1E6anBcT5wq1OAciNm73HCCyBAek_zX54/view?usp=drivesdk"
+            },
+            {
+             "id": "1uvcidltAcxrQHL2pWENx6EjS2Sb4eSXE",
+             "name": "إمتحان الرياضيات الأساسية 2022.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 888461,
+             "modifiedTime": "2026-10-23T02:38:12.638Z",
+             "webViewLink": "https://drive.google.com/file/d/1uvcidltAcxrQHL2pWENx6EjS2Sb4eSXE/view?usp=drivesdk"
+            },
+            {
+             "id": "1uLce9uebvYyzWAB3n0i42RVQAEH_7iUu",
+             "name": "إمتحان الرياضيات الأساسية 2021.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 781531,
+             "modifiedTime": "2026-10-23T02:38:07.072Z",
+             "webViewLink": "https://drive.google.com/file/d/1uLce9uebvYyzWAB3n0i42RVQAEH_7iUu/view?usp=drivesdk"
+            },
+            {
+             "id": "1wUSLGJD8ztIDQU7R6BmN5X6et9ZsIjwZ",
+             "name": "إمتحان الرياضيات الأساسية 2020.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 722376,
+             "modifiedTime": "2026-10-23T02:38:01.155Z",
+             "webViewLink": "https://drive.google.com/file/d/1wUSLGJD8ztIDQU7R6BmN5X6et9ZsIjwZ/view?usp=drivesdk"
+            },
+            {
+             "id": "16Tbv0qm5mQJEX2DYqpPdFSgY2-RjP2VX",
+             "name": "إمتحان الرياضيات الأساسية 2019.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 714110,
+             "modifiedTime": "2026-10-23T02:37:55.614Z",
+             "webViewLink": "https://drive.google.com/file/d/16Tbv0qm5mQJEX2DYqpPdFSgY2-RjP2VX/view?usp=drivesdk"
+            },
+            {
+             "id": "1BBPoZVIjz9H_ondWcqU5FOp-IzmVcPIv",
+             "name": "إمتحان الرياضيات الأساسية 2018.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 633481,
+             "modifiedTime": "2026-10-23T02:37:50.125Z",
+             "webViewLink": "https://drive.google.com/file/d/1BBPoZVIjz9H_ondWcqU5FOp-IzmVcPIv/view?usp=drivesdk"
+            },
+            {
+             "id": "1XQcRKED0MPjPoOEvNrnrJSwx4Z-M4Ri2",
+             "name": "إمتحان الرياضيات الأساسية 2017.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 810417,
+             "modifiedTime": "2026-10-23T02:37:45.058Z",
+             "webViewLink": "https://drive.google.com/file/d/1XQcRKED0MPjPoOEvNrnrJSwx4Z-M4Ri2/view?usp=drivesdk"
+            },
+            {
+             "id": "1d-wDFYWeIcidJYFyfTrYS6eWvPrFWDT6",
+             "name": "إمتحان الرياضيات الأساسية 2016.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 841632,
+             "modifiedTime": "2026-10-23T02:37:38.648Z",
+             "webViewLink": "https://drive.google.com/file/d/1d-wDFYWeIcidJYFyfTrYS6eWvPrFWDT6/view?usp=drivesdk"
+            },
+            {
+             "id": "1yd2QtqRZ6j9cAWHtOOiMEdYDYVJDXHUM",
+             "name": "إمتحان الرياضيات الأساسية 2015.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 708670,
+             "modifiedTime": "2026-10-23T02:37:32.028Z",
+             "webViewLink": "https://drive.google.com/file/d/1yd2QtqRZ6j9cAWHtOOiMEdYDYVJDXHUM/view?usp=drivesdk"
+            }
+           ]
+          },
+          {
+           "id": "1EKYB1ITlyEB0vV_LpPgLP4Se2WtUxgpk",
+           "name": "الدراسات الإسلامية",
+           "kind": "folder",
+           "mimeType": "application/vnd.google-apps.folder",
+           "modifiedTime": "2026-10-18T16:58:11.512Z",
+           "webViewLink": "https://drive.google.com/drive/folders/1EKYB1ITlyEB0vV_LpPgLP4Se2WtUxgpk",
+           "total_children": 10,
+           "children": [
+            {
+             "id": "1dGf3Yp57ZS-jUfarur-959N23BPzRcod",
+             "name": "إمتحان الدراسات الإسلامية 2024.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1488540,
+             "modifiedTime": "2026-10-23T02:46:06.624Z",
+             "webViewLink": "https://drive.google.com/file/d/1dGf3Yp57ZS-jUfarur-959N23BPzRcod/view?usp=drivesdk"
+            },
+            {
+             "id": "1kRq0FxU6_eOlMOrblnRJqCYYA24T_NLG",
+             "name": "أمتحان الدراسات الإسلامية 2023.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1923164,
+             "modifiedTime": "2026-10-23T02:46:00.389Z",
+             "webViewLink": "https://drive.google.com/file/d/1kRq0FxU6_eOlMOrblnRJqCYYA24T_NLG/view?usp=drivesdk"
+            },
+            {
+             "id": "1E7RewIbw-vYOnxqimTgbXo-OfADod2lk",
+             "name": "إمتحان الدراسات الإسلامية 2022.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 755039,
+             "modifiedTime": "2026-10-23T02:36:23.962Z",
+             "webViewLink": "https://drive.google.com/file/d/1E7RewIbw-vYOnxqimTgbXo-OfADod2lk/view?usp=drivesdk"
+            },
+            {
+             "id": "1T1j8YI3fWw0rqNFrUZQ7v26tmhDtU2hm",
+             "name": "إمتحان الدراسات الإسلامية 2021.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 794240,
+             "modifiedTime": "2026-10-23T02:36:18.737Z",
+             "webViewLink": "https://drive.google.com/file/d/1T1j8YI3fWw0rqNFrUZQ7v26tmhDtU2hm/view?usp=drivesdk"
+            },
+            {
+             "id": "1hwp3lfGhBRbw0Ne2_LCPExJ09VHFEeo_",
+             "name": "إمتحان الدراسات الإسلامية 2020.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 762193,
+             "modifiedTime": "2026-10-23T02:36:13.728Z",
+             "webViewLink": "https://drive.google.com/file/d/1hwp3lfGhBRbw0Ne2_LCPExJ09VHFEeo_/view?usp=drivesdk"
+            },
+            {
+             "id": "1VPeOnZCt33RY_Ak6o31_94W0sg0RUokx",
+             "name": "إمتحان الدراسات الإسلامية 2019.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 731451,
+             "modifiedTime": "2026-10-23T02:36:08.416Z",
+             "webViewLink": "https://drive.google.com/file/d/1VPeOnZCt33RY_Ak6o31_94W0sg0RUokx/view?usp=drivesdk"
+            },
+            {
+             "id": "1ZTnSm4NhxqO1uqNXveSsYoUtklG1mBIZ",
+             "name": "إمتحان الدراسات الإسلامية 2018.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 732960,
+             "modifiedTime": "2026-10-23T02:36:03.096Z",
+             "webViewLink": "https://drive.google.com/file/d/1ZTnSm4NhxqO1uqNXveSsYoUtklG1mBIZ/view?usp=drivesdk"
+            },
+            {
+             "id": "1gTCDpWgTWbM2Pa5eOZHqbvEq91teO37J",
+             "name": "إمتحان الدراسات الإسلامية 2017.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 873563,
+             "modifiedTime": "2026-10-23T02:35:57.705Z",
+             "webViewLink": "https://drive.google.com/file/d/1gTCDpWgTWbM2Pa5eOZHqbvEq91teO37J/view?usp=drivesdk"
+            },
+            {
+             "id": "1oGRxtu5tauIaaf6Js2LX_CbO9dYEJ8ak",
+             "name": "إمتحان الدراسات الإسلامية 2016.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 671053,
+             "modifiedTime": "2026-10-23T02:35:52.140Z",
+             "webViewLink": "https://drive.google.com/file/d/1oGRxtu5tauIaaf6Js2LX_CbO9dYEJ8ak/view?usp=drivesdk"
+            },
+            {
+             "id": "1oBgGvZW6WcpGuBiT9icgp0JnLKKaAKCt",
+             "name": "إمتحان الدراسات الإسلامية 2015.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 693754,
+             "modifiedTime": "2026-10-23T02:35:45.812Z",
+             "webViewLink": "https://drive.google.com/file/d/1oBgGvZW6WcpGuBiT9icgp0JnLKKaAKCt/view?usp=drivesdk"
+            }
+           ]
+          },
+          {
+           "id": "1rPz7WVwEo-qECQIu0q7uL30iKx2j5zoL",
+           "name": "الجغرافيا",
+           "kind": "folder",
+           "mimeType": "application/vnd.google-apps.folder",
+           "modifiedTime": "2026-10-18T16:56:04.941Z",
+           "webViewLink": "https://drive.google.com/drive/folders/1rPz7WVwEo-qECQIu0q7uL30iKx2j5zoL",
+           "total_children": 10,
+           "children": [
+            {
+             "id": "1HTOeadZF5zueIWyGgbG61Z-vTeYmeXRm",
+             "name": "إمتحان الجغرافيا 2024.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 2013231,
+             "modifiedTime": "2026-10-23T02:45:16.683Z",
+             "webViewLink": "https://drive.google.com/file/d/1HTOeadZF5zueIWyGgbG61Z-vTeYmeXRm/view?usp=drivesdk"
+            },
+            {
+             "id": "1gykZ-6iMAcmgeSZqpguzT1qG7bTAYoNP",
+             "name": "إمتحان الجغرافيا 2023.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 2934580,
+             "modifiedTime": "2026-10-23T02:45:11.521Z",
+             "webViewLink": "https://drive.google.com/file/d/1gykZ-6iMAcmgeSZqpguzT1qG7bTAYoNP/view?usp=drivesdk"
+            },
+            {
+             "id": "1LExLKPRC8Nf0O12k1uDyGrEYfU8Xt5fO",
+             "name": "إمتحان الجغرافيا 2022.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 2102683,
+             "modifiedTime": "2026-10-23T02:33:05.213Z",
+             "webViewLink": "https://drive.google.com/file/d/1LExLKPRC8Nf0O12k1uDyGrEYfU8Xt5fO/view?usp=drivesdk"
+            },
+            {
+             "id": "1iPsqCRAwTJbhaI5bH7gsXnGu3N9QzFeE",
+             "name": "إمتحان الجغرافيا 2021.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1260952,
+             "modifiedTime": "2026-10-23T02:32:57.480Z",
+             "webViewLink": "https://drive.google.com/file/d/1iPsqCRAwTJbhaI5bH7gsXnGu3N9QzFeE/view?usp=drivesdk"
+            },
+            {
+             "id": "1HOokFZDky8c2EfKcHhqgf7tySo_4AVyf",
+             "name": "إمتحان الجغرافيا 2020.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1189998,
+             "modifiedTime": "2026-10-23T02:32:52.361Z",
+             "webViewLink": "https://drive.google.com/file/d/1HOokFZDky8c2EfKcHhqgf7tySo_4AVyf/view?usp=drivesdk"
+            },
+            {
+             "id": "1evCMvTu35OpRrgq25J9NF20lBCDvQhi5",
+             "name": "إمتحان الجغرافيا 2019.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1052901,
+             "modifiedTime": "2026-10-23T02:32:46.785Z",
+             "webViewLink": "https://drive.google.com/file/d/1evCMvTu35OpRrgq25J9NF20lBCDvQhi5/view?usp=drivesdk"
+            },
+            {
+             "id": "10R4oaeGV77Gxy2GrLbB8f3h7dshkkQhy",
+             "name": "إمتحان الجغرافيا 2018.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1062572,
+             "modifiedTime": "2026-10-23T02:32:41.313Z",
+             "webViewLink": "https://drive.google.com/file/d/10R4oaeGV77Gxy2GrLbB8f3h7dshkkQhy/view?usp=drivesdk"
+            },
+            {
+             "id": "1L0fl36LlOxZGyOAGuy8TW-kaBtRbk9pC",
+             "name": "إمتحان الجغرافيا 2017.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1282605,
+             "modifiedTime": "2026-10-23T02:32:36.699Z",
+             "webViewLink": "https://drive.google.com/file/d/1L0fl36LlOxZGyOAGuy8TW-kaBtRbk9pC/view?usp=drivesdk"
+            },
+            {
+             "id": "1RZGtkxdTqd6Wdkyzo1V57pSNjKcf8fpf",
+             "name": "إمتحان الجغرافيا 2016.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1165455,
+             "modifiedTime": "2026-10-23T02:32:31.966Z",
+             "webViewLink": "https://drive.google.com/file/d/1RZGtkxdTqd6Wdkyzo1V57pSNjKcf8fpf/view?usp=drivesdk"
+            },
+            {
+             "id": "1uSpP3LBeIHhxVscvAW6LnahSvF5nRlG1",
+             "name": "إمتحان الجغرافيا 2015.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1187435,
+             "modifiedTime": "2026-10-23T02:32:26.741Z",
+             "webViewLink": "https://drive.google.com/file/d/1uSpP3LBeIHhxVscvAW6LnahSvF5nRlG1/view?usp=drivesdk"
+            }
+           ]
+          },
+          {
+           "id": "1eDlsUwY7oSPIwuzre7xSPif1zEIFOJoa",
+           "name": "التاريخ",
+           "kind": "folder",
+           "mimeType": "application/vnd.google-apps.folder",
+           "modifiedTime": "2026-10-18T16:55:58.992Z",
+           "webViewLink": "https://drive.google.com/drive/folders/1eDlsUwY7oSPIwuzre7xSPif1zEIFOJoa",
+           "total_children": 10,
+           "children": [
+            {
+             "id": "1F7lVMWRuhxER53iRyG6GTni0P2bTtPoy",
+             "name": "إمتحان الرياضيات الأساسية 2024.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1690491,
+             "modifiedTime": "2026-10-23T02:44:28.150Z",
+             "webViewLink": "https://drive.google.com/file/d/1F7lVMWRuhxER53iRyG6GTni0P2bTtPoy/view?usp=drivesdk"
+            },
+            {
+             "id": "1EFUj_cXM1j02iU0PagBwDsrGPsO5FqoM",
+             "name": "إمتحان الرياضيات الأساسية 2023.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 2021310,
+             "modifiedTime": "2026-10-23T02:44:22.723Z",
+             "webViewLink": "https://drive.google.com/file/d/1EFUj_cXM1j02iU0PagBwDsrGPsO5FqoM/view?usp=drivesdk"
+            },
+            {
+             "id": "1t6-Ydf1L0JfpfLPQpNf55VVl-BBC4SJs",
+             "name": "إمتحان التاريخ 2022.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1813727,
+             "modifiedTime": "2026-10-23T02:34:52.697Z",
+             "webViewLink": "https://drive.google.com/file/d/1t6-Ydf1L0JfpfLPQpNf55VVl-BBC4SJs/view?usp=drivesdk"
+            },
+            {
+             "id": "1iZresAS5Y5yleZcjRHA56pwy_Sh_I80h",
+             "name": "إمتحان التاريخ 2021.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 657027,
+             "modifiedTime": "2026-10-23T02:34:44.428Z",
+             "webViewLink": "https://drive.google.com/file/d/1iZresAS5Y5yleZcjRHA56pwy_Sh_I80h/view?usp=drivesdk"
+            },
+            {
+             "id": "1jvTH5KLUrcWzd7_QgDl2o84WVF0aFvwb",
+             "name": "إمتحان التاريخ 2020.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1124551,
+             "modifiedTime": "2026-10-23T02:34:36.912Z",
+             "webViewLink": "https://drive.google.com/file/d/1jvTH5KLUrcWzd7_QgDl2o84WVF0aFvwb/view?usp=drivesdk"
+            },
+            {
+             "id": "1yEYQBjXzAmDYfzCiDe0v4c1NpnA0hY0c",
+             "name": "إمتحان التاريخ 2019.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1065991,
+             "modifiedTime": "2026-10-23T02:34:31.723Z",
+             "webViewLink": "https://drive.google.com/file/d/1yEYQBjXzAmDYfzCiDe0v4c1NpnA0hY0c/view?usp=drivesdk"
+            },
+            {
+             "id": "1Heqcu1KdXWKQVRb-Db271RTeMeysDFWg",
+             "name": "إمتحان التاريخ 2018.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 987566,
+             "modifiedTime": "2026-10-23T02:34:26.245Z",
+             "webViewLink": "https://drive.google.com/file/d/1Heqcu1KdXWKQVRb-Db271RTeMeysDFWg/view?usp=drivesdk"
+            },
+            {
+             "id": "1smpkCYWHO2S6GTzL3X2SvVEgHqfg8Dug",
+             "name": "إمتحان التاريخ 2017.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1133317,
+             "modifiedTime": "2026-10-23T02:34:21.245Z",
+             "webViewLink": "https://drive.google.com/file/d/1smpkCYWHO2S6GTzL3X2SvVEgHqfg8Dug/view?usp=drivesdk"
+            },
+            {
+             "id": "1-1ZRA3ZlHMXfKeVEuX2ehZZKE3JmnZi0",
+             "name": "إمتحان التاريخ 2016.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1168739,
+             "modifiedTime": "2026-10-23T02:34:16.367Z",
+             "webViewLink": "https://drive.google.com/file/d/1-1ZRA3ZlHMXfKeVEuX2ehZZKE3JmnZi0/view?usp=drivesdk"
+            },
+            {
+             "id": "1hTSFWNbyxrv3xSKAZ2ch3dHuT5h9qLld",
+             "name": "إمتحان التاريخ 2015.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1094143,
+             "modifiedTime": "2026-10-23T02:34:09.068Z",
+             "webViewLink": "https://drive.google.com/file/d/1hTSFWNbyxrv3xSKAZ2ch3dHuT5h9qLld/view?usp=drivesdk"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "179wpTnbeGBFDgEUf0Ji41UTFnOA_W4UI",
+         "name": "امتحانات القسم العلمي",
+         "kind": "folder",
+         "mimeType": "application/vnd.google-apps.folder",
+         "modifiedTime": "2026-10-18T16:35:18.096Z",
+         "webViewLink": "https://drive.google.com/drive/folders/179wpTnbeGBFDgEUf0Ji41UTFnOA_W4UI",
+         "total_children": 6,
+         "children": [
+          {
+           "id": "1-Nd8xKO_Gu-iiNge_k_FqXS4vWGj3EpJ",
+           "name": "الحاسوب",
+           "kind": "folder",
+           "mimeType": "application/vnd.google-apps.folder",
+           "modifiedTime": "2026-10-18T16:55:45.009Z",
+           "webViewLink": "https://drive.google.com/drive/folders/1-Nd8xKO_Gu-iiNge_k_FqXS4vWGj3EpJ",
+           "total_children": 9,
+           "children": [
+            {
+             "id": "12wr4UYpX31TD1joIKZJnltyXyxlL_DJK",
+             "name": "علوم الحاسوب 2023.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 3113027,
+             "modifiedTime": "2026-10-23T02:30:38.294Z",
+             "webViewLink": "https://drive.google.com/file/d/12wr4UYpX31TD1joIKZJnltyXyxlL_DJK/view?usp=drivesdk"
+            },
+            {
+             "id": "1S5qTp69ufkKO6gatOKLSNuFRRK968fa7",
+             "name": "إمتحان علوم الحاسوب 2022.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1762795,
+             "modifiedTime": "2026-10-23T02:30:33.542Z",
+             "webViewLink": "https://drive.google.com/file/d/1S5qTp69ufkKO6gatOKLSNuFRRK968fa7/view?usp=drivesdk"
+            },
+            {
+             "id": "1aVSio6GnXO6mrZp3V_7GRh2EVf99YtLn",
+             "name": "إمتحان علوم الحاسوب 2021.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 880549,
+             "modifiedTime": "2026-10-23T02:30:27.973Z",
+             "webViewLink": "https://drive.google.com/file/d/1aVSio6GnXO6mrZp3V_7GRh2EVf99YtLn/view?usp=drivesdk"
+            },
+            {
+             "id": "1uDBYO77cMIrOI_66faBKYia6LvjMdQOy",
+             "name": "إمتحان علوم الحاسوب 2020.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 900640,
+             "modifiedTime": "2026-10-23T02:30:22.252Z",
+             "webViewLink": "https://drive.google.com/file/d/1uDBYO77cMIrOI_66faBKYia6LvjMdQOy/view?usp=drivesdk"
+            },
+            {
+             "id": "1Ifsa1aI-ExJ5poXLnumvXKHZ-q-_KFuG",
+             "name": "إمتحان علوم الحاسوب 2019.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 969316,
+             "modifiedTime": "2026-10-23T02:30:16.427Z",
+             "webViewLink": "https://drive.google.com/file/d/1Ifsa1aI-ExJ5poXLnumvXKHZ-q-_KFuG/view?usp=drivesdk"
+            },
+            {
+             "id": "16Q2bQ4mDQaBogr2uKwkCQzkzs_7G3vVh",
+             "name": "إمتحان علوم الحاسوب 2018.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 929585,
+             "modifiedTime": "2026-10-23T02:30:11.100Z",
+             "webViewLink": "https://drive.google.com/file/d/16Q2bQ4mDQaBogr2uKwkCQzkzs_7G3vVh/view?usp=drivesdk"
+            },
+            {
+             "id": "13DaDbIIBZ4EA-Jux6Kxp2ax2AktYGCAF",
+             "name": "إمتحان علوم الحاسوب 2017.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 996584,
+             "modifiedTime": "2026-10-23T02:30:05.631Z",
+             "webViewLink": "https://drive.google.com/file/d/13DaDbIIBZ4EA-Jux6Kxp2ax2AktYGCAF/view?usp=drivesdk"
+            },
+            {
+             "id": "1vo7Q6KHWuuQluTkNeRntlM0kGyLHc_9y",
+             "name": "إمتحان علوم الحاسوب 2016.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 983368,
+             "modifiedTime": "2026-10-23T02:30:00.801Z",
+             "webViewLink": "https://drive.google.com/file/d/1vo7Q6KHWuuQluTkNeRntlM0kGyLHc_9y/view?usp=drivesdk"
+            },
+            {
+             "id": "1tO8bnWX544M0pjnyxu2JA_yNu4crcOA5",
+             "name": "إمتحان علوم الحاسوب 2015.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 808064,
+             "modifiedTime": "2026-10-23T02:29:54.621Z",
+             "webViewLink": "https://drive.google.com/file/d/1tO8bnWX544M0pjnyxu2JA_yNu4crcOA5/view?usp=drivesdk"
+            }
+           ]
+          },
+          {
+           "id": "1FlsO-WX0CtShmuW6w-aF-7Ww4-qDaFKW",
+           "name": "العلوم الهندسية",
+           "kind": "folder",
+           "mimeType": "application/vnd.google-apps.folder",
+           "modifiedTime": "2026-10-18T16:55:40.112Z",
+           "webViewLink": "https://drive.google.com/drive/folders/1FlsO-WX0CtShmuW6w-aF-7Ww4-qDaFKW",
+           "total_children": 9,
+           "children": [
+            {
+             "id": "1wtbvsKgpz4IJ_e9L1gZ_TiXCbYQ2GEmw",
+             "name": "العلوم الهندسية 2023.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 2239300,
+             "modifiedTime": "2026-10-23T02:28:58.268Z",
+             "webViewLink": "https://drive.google.com/file/d/1wtbvsKgpz4IJ_e9L1gZ_TiXCbYQ2GEmw/view?usp=drivesdk"
+            },
+            {
+             "id": "13qY_9zKP6lfeAoY52Za0EED_JxZOXPXW",
+             "name": "إمتحان العلوم الهندسية 2022.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1598875,
+             "modifiedTime": "2026-10-23T02:28:52.824Z",
+             "webViewLink": "https://drive.google.com/file/d/13qY_9zKP6lfeAoY52Za0EED_JxZOXPXW/view?usp=drivesdk"
+            },
+            {
+             "id": "1qF6limGZV7MQZyXfUzySit8Bh7SePlrC",
+             "name": "إمتحان العلوم الهندسية 2021.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 913206,
+             "modifiedTime": "2026-10-23T02:28:23.396Z",
+             "webViewLink": "https://drive.google.com/file/d/1qF6limGZV7MQZyXfUzySit8Bh7SePlrC/view?usp=drivesdk"
+            },
+            {
+             "id": "1npFUdgPD9hyQkTPBoHXfdZ-uhMAUU7ei",
+             "name": "إمتحان العلوم الهندسية 2020.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 878642,
+             "modifiedTime": "2026-10-23T02:28:17.097Z",
+             "webViewLink": "https://drive.google.com/file/d/1npFUdgPD9hyQkTPBoHXfdZ-uhMAUU7ei/view?usp=drivesdk"
+            },
+            {
+             "id": "1YDzArGaM8_NZPEU670Ey4fyMOOQnDu17",
+             "name": "إمتحان العلوم الهندسية 2019.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 897303,
+             "modifiedTime": "2026-10-23T02:28:11.435Z",
+             "webViewLink": "https://drive.google.com/file/d/1YDzArGaM8_NZPEU670Ey4fyMOOQnDu17/view?usp=drivesdk"
+            },
+            {
+             "id": "1jfMDgNo9YjJHs5UDUn3tVf3Fdy97g6hN",
+             "name": "إمتحان العلوم الهندسية 2018.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 889149,
+             "modifiedTime": "2026-10-23T02:28:06.441Z",
+             "webViewLink": "https://drive.google.com/file/d/1jfMDgNo9YjJHs5UDUn3tVf3Fdy97g6hN/view?usp=drivesdk"
+            },
+            {
+             "id": "1i0T8PcRuuBqxx3Jq2V0PNryKgrMtRa0D",
+             "name": "إمتحان العلوم الهندسية 2017.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 913150,
+             "modifiedTime": "2026-10-23T02:28:00.435Z",
+             "webViewLink": "https://drive.google.com/file/d/1i0T8PcRuuBqxx3Jq2V0PNryKgrMtRa0D/view?usp=drivesdk"
+            },
+            {
+             "id": "1A_oVaokdsfkMN1OH7pTgFSnxbYzuugjW",
+             "name": "إمتحان العلوم الهندسية 2016.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1028555,
+             "modifiedTime": "2026-10-23T02:27:54.971Z",
+             "webViewLink": "https://drive.google.com/file/d/1A_oVaokdsfkMN1OH7pTgFSnxbYzuugjW/view?usp=drivesdk"
+            },
+            {
+             "id": "1ccTEZ_nRH2e1ydVlLXZCg6PO3I2NQyRd",
+             "name": "إمتحان العلوم الهندسية 2015.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 830471,
+             "modifiedTime": "2026-10-23T02:27:49.115Z",
+             "webViewLink": "https://drive.google.com/file/d/1ccTEZ_nRH2e1ydVlLXZCg6PO3I2NQyRd/view?usp=drivesdk"
+            }
+           ]
+          },
+          {
+           "id": "1Q-L8v1MKx7vfAJ0cB35AJN-CQvEcXlYq",
+           "name": "الرياضيات المتخصصة",
+           "kind": "folder",
+           "mimeType": "application/vnd.google-apps.folder",
+           "modifiedTime": "2026-10-18T16:55:33.047Z",
+           "webViewLink": "https://drive.google.com/drive/folders/1Q-L8v1MKx7vfAJ0cB35AJN-CQvEcXlYq",
+           "total_children": 9,
+           "children": [
+            {
+             "id": "1D4eBqrQj9HlkxqVOE5i6fp5VbFYmc9rD",
+             "name": "الرياضيات المتخصصة 2023.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 3942171,
+             "modifiedTime": "2026-10-19T18:02:31.617Z",
+             "webViewLink": "https://drive.google.com/file/d/1D4eBqrQj9HlkxqVOE5i6fp5VbFYmc9rD/view?usp=drivesdk"
+            },
+            {
+             "id": "1u927_JsyHoavFrzA1vMGatOfTpe51aqm",
+             "name": "إمتحان الرياضيات المتخصصة 2022.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1214776,
+             "modifiedTime": "2026-10-19T18:02:25.051Z",
+             "webViewLink": "https://drive.google.com/file/d/1u927_JsyHoavFrzA1vMGatOfTpe51aqm/view?usp=drivesdk"
+            },
+            {
+             "id": "1rpuN6GOs8CLzT-fIzt1cMw1mt3N3A4m1",
+             "name": "إمتحان الرياضيات المتخصصة 2021.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 642791,
+             "modifiedTime": "2026-10-19T18:02:19.208Z",
+             "webViewLink": "https://drive.google.com/file/d/1rpuN6GOs8CLzT-fIzt1cMw1mt3N3A4m1/view?usp=drivesdk"
+            },
+            {
+             "id": "1KlNAObkIbetjUco_A2EXbUSwOkTw8XKK",
+             "name": "إمتحان الرياضيات المتخصصة 2020.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 550601,
+             "modifiedTime": "2026-10-19T18:02:11.852Z",
+             "webViewLink": "https://drive.google.com/file/d/1KlNAObkIbetjUco_A2EXbUSwOkTw8XKK/view?usp=drivesdk"
+            },
+            {
+             "id": "1pmqJeGOVFD9fN3lEMsaMx-OGg65fBMrX",
+             "name": "إمتحان الرياضيات المتخصصة 2019.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 597548,
+             "modifiedTime": "2026-10-19T18:02:06.417Z",
+             "webViewLink": "https://drive.google.com/file/d/1pmqJeGOVFD9fN3lEMsaMx-OGg65fBMrX/view?usp=drivesdk"
+            },
+            {
+             "id": "1d1NcG6tM0ViEPd3H6YLA2yvUEs6FF-cX",
+             "name": "إمتحان الرياضيات المتخصصة 2018.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 595963,
+             "modifiedTime": "2026-10-19T18:01:59.431Z",
+             "webViewLink": "https://drive.google.com/file/d/1d1NcG6tM0ViEPd3H6YLA2yvUEs6FF-cX/view?usp=drivesdk"
+            },
+            {
+             "id": "1k_KRJ2pJr7QTHi8IqeMaReGYuL4P9L0w",
+             "name": "إمتحان الرياضيات المتخصصة 2017.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 651184,
+             "modifiedTime": "2026-10-19T18:01:53.441Z",
+             "webViewLink": "https://drive.google.com/file/d/1k_KRJ2pJr7QTHi8IqeMaReGYuL4P9L0w/view?usp=drivesdk"
+            },
+            {
+             "id": "195jU_ak_pjUXIBEXxWSSKLMg-6PMNffA",
+             "name": "إمتحان الرياضيات المتخصصة 2016.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 694762,
+             "modifiedTime": "2026-10-19T18:01:47.998Z",
+             "webViewLink": "https://drive.google.com/file/d/195jU_ak_pjUXIBEXxWSSKLMg-6PMNffA/view?usp=drivesdk"
+            },
+            {
+             "id": "1ZgyUn9RAu9JN51XxCbrCjSVW3yBOWVwD",
+             "name": "امتحان الرياضيات المتخصصة 2015.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 626948,
+             "modifiedTime": "2026-10-19T18:01:42.069Z",
+             "webViewLink": "https://drive.google.com/file/d/1ZgyUn9RAu9JN51XxCbrCjSVW3yBOWVwD/view?usp=drivesdk"
+            }
+           ]
+          },
+          {
+           "id": "1chOJJVjspawdgDH6QIiucEGlkyewdn6L",
+           "name": "الأحياء",
+           "kind": "folder",
+           "mimeType": "application/vnd.google-apps.folder",
+           "modifiedTime": "2026-10-18T16:55:24.878Z",
+           "webViewLink": "https://drive.google.com/drive/folders/1chOJJVjspawdgDH6QIiucEGlkyewdn6L",
+           "total_children": 13,
+           "children": [
+            {
+             "id": "14otMsl2leg-wi33qod6nH2U0NJDqrQcf",
+             "name": "إمتحان الأحياء 2024.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 3097402,
+             "modifiedTime": "2026-10-19T17:23:55.057Z",
+             "webViewLink": "https://drive.google.com/file/d/14otMsl2leg-wi33qod6nH2U0NJDqrQcf/view?usp=drivesdk"
+            },
+            {
+             "id": "1ExgpPALv5Z2p63zuXFY08l4N4cr_6sYU",
+             "name": "إمتحان_الأحياء_2023.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1466654,
+             "modifiedTime": "2026-10-19T17:23:48.844Z",
+             "webViewLink": "https://drive.google.com/file/d/1ExgpPALv5Z2p63zuXFY08l4N4cr_6sYU/view?usp=drivesdk"
+            },
+            {
+             "id": "1w8OzG13obQ7bZjSRhqkOmLCoZ0tmyXH6",
+             "name": "إمتحان الأحياء 2022.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1868347,
+             "modifiedTime": "2026-10-19T17:23:43.967Z",
+             "webViewLink": "https://drive.google.com/file/d/1w8OzG13obQ7bZjSRhqkOmLCoZ0tmyXH6/view?usp=drivesdk"
+            },
+            {
+             "id": "1n_TqrZaDKCuVVMzuhnCXqx1XzAMFUSB9",
+             "name": "إمتحان الأحياء 2021.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 3672776,
+             "modifiedTime": "2026-10-19T17:23:37.032Z",
+             "webViewLink": "https://drive.google.com/file/d/1n_TqrZaDKCuVVMzuhnCXqx1XzAMFUSB9/view?usp=drivesdk"
+            },
+            {
+             "id": "1xd8rlpWpIr2qU-67d0imbzPYiM56RXgS",
+             "name": "إمتحان الأحياء 2016.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 4207201,
+             "modifiedTime": "2026-10-19T17:23:29.429Z",
+             "webViewLink": "https://drive.google.com/file/d/1xd8rlpWpIr2qU-67d0imbzPYiM56RXgS/view?usp=drivesdk"
+            },
+            {
+             "id": "16W4wxIl44879atHYzpmagICj5Ii9Fla6",
+             "name": "إمتحان الأحياء 2015.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1261521,
+             "modifiedTime": "2026-10-19T17:23:17.960Z",
+             "webViewLink": "https://drive.google.com/file/d/16W4wxIl44879atHYzpmagICj5Ii9Fla6/view?usp=drivesdk"
+            },
+            {
+             "id": "1_BTME2v07t_0Ht6OErBiLFbpzr40NfiY",
+             "name": "إمتحان الأحياء 2020.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 3699830,
+             "modifiedTime": "2026-10-19T17:22:42.938Z",
+             "webViewLink": "https://drive.google.com/file/d/1_BTME2v07t_0Ht6OErBiLFbpzr40NfiY/view?usp=drivesdk"
+            },
+            {
+             "id": "1JKG3Th5McLBMBy7cVh-eKlNECKf6Iv6x",
+             "name": "إمتحان الأحياء 2019.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 872922,
+             "modifiedTime": "2026-10-19T17:22:36.904Z",
+             "webViewLink": "https://drive.google.com/file/d/1JKG3Th5McLBMBy7cVh-eKlNECKf6Iv6x/view?usp=drivesdk"
+            },
+            {
+             "id": "14U8TkrMmnF1kipvVjsDs3UkWA35lBlp9",
+             "name": "إمتحان الأحياء 2018.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1228905,
+             "modifiedTime": "2026-10-19T17:22:29.989Z",
+             "webViewLink": "https://drive.google.com/file/d/14U8TkrMmnF1kipvVjsDs3UkWA35lBlp9/view?usp=drivesdk"
+            },
+            {
+             "id": "1q_vtns1oNga29es-VekDpTFluETLylj7",
+             "name": "إمتحان الأحياء 2017.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 4230408,
+             "modifiedTime": "2026-10-19T17:22:23.236Z",
+             "webViewLink": "https://drive.google.com/file/d/1q_vtns1oNga29es-VekDpTFluETLylj7/view?usp=drivesdk"
+            },
+            {
+             "id": "1mfAJggn7gpQcOrPK5CK-9c4oI97CDFgl",
+             "name": "إمتحان الأحياء 2014.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 2293199,
+             "modifiedTime": "2026-10-19T17:22:13.558Z",
+             "webViewLink": "https://drive.google.com/file/d/1mfAJggn7gpQcOrPK5CK-9c4oI97CDFgl/view?usp=drivesdk"
+            },
+            {
+             "id": "14B1EAW-kw6dowGQB5oqz3YVG0Y1vFDPn",
+             "name": "إمتحان الأحياء 2013.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 3622034,
+             "modifiedTime": "2026-10-19T17:22:08.131Z",
+             "webViewLink": "https://drive.google.com/file/d/14B1EAW-kw6dowGQB5oqz3YVG0Y1vFDPn/view?usp=drivesdk"
+            },
+            {
+             "id": "19ddsmnNOAiwvm7PQlRlktwrbRykN39bj",
+             "name": "إمتحان الأحياء 2012.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 3828315,
+             "modifiedTime": "2026-10-19T17:22:00.155Z",
+             "webViewLink": "https://drive.google.com/file/d/19ddsmnNOAiwvm7PQlRlktwrbRykN39bj/view?usp=drivesdk"
+            }
+           ]
+          },
+          {
+           "id": "1hoq19z7ifkP6uh2nsgfXyvGqRoMZIhmL",
+           "name": "الفيزياء",
+           "kind": "folder",
+           "mimeType": "application/vnd.google-apps.folder",
+           "modifiedTime": "2026-10-18T16:55:17.913Z",
+           "webViewLink": "https://drive.google.com/drive/folders/1hoq19z7ifkP6uh2nsgfXyvGqRoMZIhmL",
+           "total_children": 9,
+           "children": [
+            {
+             "id": "1ILIUYVNYdrScC2VijKPS-Pop3MQa4MXS",
+             "name": "الفيزياء 2023.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 3866251,
+             "modifiedTime": "2026-10-23T02:26:20.149Z",
+             "webViewLink": "https://drive.google.com/file/d/1ILIUYVNYdrScC2VijKPS-Pop3MQa4MXS/view?usp=drivesdk"
+            },
+            {
+             "id": "15Xhk2PJIsf9_jIVP-wM6B5XoI5Ze_qIe",
+             "name": "إمتحان الفـزياء 2022.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1644065,
+             "modifiedTime": "2026-10-23T02:26:13.678Z",
+             "webViewLink": "https://drive.google.com/file/d/15Xhk2PJIsf9_jIVP-wM6B5XoI5Ze_qIe/view?usp=drivesdk"
+            },
+            {
+             "id": "1RKM6rK2AJKNfEy2BnLP0rxTy1f1laBZM",
+             "name": "إمتحان الفزياء 2021.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 944483,
+             "modifiedTime": "2026-10-23T02:26:08.298Z",
+             "webViewLink": "https://drive.google.com/file/d/1RKM6rK2AJKNfEy2BnLP0rxTy1f1laBZM/view?usp=drivesdk"
+            },
+            {
+             "id": "1jVyAhUSPYJ0V-lB7LvU7haZ8cZLmH728",
+             "name": "إمتحان الفزياء 2020.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1170239,
+             "modifiedTime": "2026-10-23T02:26:02.518Z",
+             "webViewLink": "https://drive.google.com/file/d/1jVyAhUSPYJ0V-lB7LvU7haZ8cZLmH728/view?usp=drivesdk"
+            },
+            {
+             "id": "1QyzFYrK_BoirY5naYt3s2TNT48qxkqAH",
+             "name": "إمتحان الفزياء 2019.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 990989,
+             "modifiedTime": "2026-10-23T02:25:56.848Z",
+             "webViewLink": "https://drive.google.com/file/d/1QyzFYrK_BoirY5naYt3s2TNT48qxkqAH/view?usp=drivesdk"
+            },
+            {
+             "id": "1q-2Jlk5IedmYEy-klHoTImILDzWd9nUI",
+             "name": "إمتحان الفزياء 2018.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 973203,
+             "modifiedTime": "2026-10-23T02:25:51.536Z",
+             "webViewLink": "https://drive.google.com/file/d/1q-2Jlk5IedmYEy-klHoTImILDzWd9nUI/view?usp=drivesdk"
+            },
+            {
+             "id": "1BWvt1cKUr8HjR31pxAy5rnqU80-xomcn",
+             "name": "إمتحان الفزياء 2017.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1043402,
+             "modifiedTime": "2026-10-23T02:25:45.339Z",
+             "webViewLink": "https://drive.google.com/file/d/1BWvt1cKUr8HjR31pxAy5rnqU80-xomcn/view?usp=drivesdk"
+            },
+            {
+             "id": "1FKXBMNTMuknIQo3Oik4_hf6KDqdHsU-t",
+             "name": "إمتحان الفزياء 2016.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1098645,
+             "modifiedTime": "2026-10-23T02:25:39.190Z",
+             "webViewLink": "https://drive.google.com/file/d/1FKXBMNTMuknIQo3Oik4_hf6KDqdHsU-t/view?usp=drivesdk"
+            },
+            {
+             "id": "1ydFmQKphYxxP2T5ZNjxzNGQ7FMQNxjYv",
+             "name": "إمتحان الفزياء 2015.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 981043,
+             "modifiedTime": "2026-10-23T02:25:31.112Z",
+             "webViewLink": "https://drive.google.com/file/d/1ydFmQKphYxxP2T5ZNjxzNGQ7FMQNxjYv/view?usp=drivesdk"
+            }
+           ]
+          },
+          {
+           "id": "1Im6TRBAY63j1EBmwPfU4YKQjQ-DEitMo",
+           "name": "الكيمياء",
+           "kind": "folder",
+           "mimeType": "application/vnd.google-apps.folder",
+           "modifiedTime": "2026-10-18T16:55:10.207Z",
+           "webViewLink": "https://drive.google.com/drive/folders/1Im6TRBAY63j1EBmwPfU4YKQjQ-DEitMo",
+           "total_children": 11,
+           "children": [
+            {
+             "id": "1onIItWL8EEVakpfx1TRegeCFItAcK8Cv",
+             "name": "إمتحان الكيمياء2024.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 5447084,
+             "modifiedTime": "2026-10-19T17:53:39.921Z",
+             "webViewLink": "https://drive.google.com/file/d/1onIItWL8EEVakpfx1TRegeCFItAcK8Cv/view?usp=drivesdk"
+            },
+            {
+             "id": "17Ma3By1eHZ9vtBm6Lhz_EQeDc3Yjni7S",
+             "name": "الكيمياء 2023.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 3496743,
+             "modifiedTime": "2026-10-19T17:45:39.150Z",
+             "webViewLink": "https://drive.google.com/file/d/17Ma3By1eHZ9vtBm6Lhz_EQeDc3Yjni7S/view?usp=drivesdk"
+            },
+            {
+             "id": "1FnNpd5jE7cj_Bbk5E74NjcjMWcXGQIRi",
+             "name": "إمتحان الكيمياء 2022.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 2005530,
+             "modifiedTime": "2026-10-19T17:45:31.341Z",
+             "webViewLink": "https://drive.google.com/file/d/1FnNpd5jE7cj_Bbk5E74NjcjMWcXGQIRi/view?usp=drivesdk"
+            },
+            {
+             "id": "1S8-FI1k7o8CArzfT1Bwt5TQDvT444bRY",
+             "name": "إمتحان الكيمياء 2021.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1046029,
+             "modifiedTime": "2026-10-19T17:45:09.559Z",
+             "webViewLink": "https://drive.google.com/file/d/1S8-FI1k7o8CArzfT1Bwt5TQDvT444bRY/view?usp=drivesdk"
+            },
+            {
+             "id": "1P3kGCz7lmEfXuXcSQmDpTW-zkBW7Mwr9",
+             "name": "إمتحان الكيمياء 2020.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1515363,
+             "modifiedTime": "2026-10-19T17:45:04.274Z",
+             "webViewLink": "https://drive.google.com/file/d/1P3kGCz7lmEfXuXcSQmDpTW-zkBW7Mwr9/view?usp=drivesdk"
+            },
+            {
+             "id": "1wJ0gSPKv82wpDsyJelFTiDLPpyS0N28Y",
+             "name": "إمتحان الكيمياء 2019.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1163455,
+             "modifiedTime": "2026-10-19T17:44:54.901Z",
+             "webViewLink": "https://drive.google.com/file/d/1wJ0gSPKv82wpDsyJelFTiDLPpyS0N28Y/view?usp=drivesdk"
+            },
+            {
+             "id": "1nGto_qSv5vr5QuyW0LA8vKOOOfdnb7H3",
+             "name": "إمتحان الكيمياء 2018 المكشوف.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1374594,
+             "modifiedTime": "2026-10-19T17:44:32.677Z",
+             "webViewLink": "https://drive.google.com/file/d/1nGto_qSv5vr5QuyW0LA8vKOOOfdnb7H3/view?usp=drivesdk"
+            },
+            {
+             "id": "1wfV5FgnrIDTAry4bOzOlkROVAHVbbUcr",
+             "name": "إمتحان الكيمياء 2018 البديل.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1008881,
+             "modifiedTime": "2026-10-19T17:44:15.104Z",
+             "webViewLink": "https://drive.google.com/file/d/1wfV5FgnrIDTAry4bOzOlkROVAHVbbUcr/view?usp=drivesdk"
+            },
+            {
+             "id": "1RR-f25LHtSOgXX_wPy6DuKJG7c51bhIB",
+             "name": "إمتحان الكيمياء 2017.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1631983,
+             "modifiedTime": "2026-10-19T17:44:03.382Z",
+             "webViewLink": "https://drive.google.com/file/d/1RR-f25LHtSOgXX_wPy6DuKJG7c51bhIB/view?usp=drivesdk"
+            },
+            {
+             "id": "1ZNsnfQo-MkqxK_Nx7PM3opAVVTQRzNvK",
+             "name": "إمتحان الكيمياء 2016.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1610946,
+             "modifiedTime": "2026-10-19T17:43:55.984Z",
+             "webViewLink": "https://drive.google.com/file/d/1ZNsnfQo-MkqxK_Nx7PM3opAVVTQRzNvK/view?usp=drivesdk"
+            },
+            {
+             "id": "1x0TJV5ISLeliWtCv1dxwDZrkUbcD5Tkw",
+             "name": "إمتحان الكيمياء 2015.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1177521,
+             "modifiedTime": "2026-10-19T17:43:42.663Z",
+             "webViewLink": "https://drive.google.com/file/d/1x0TJV5ISLeliWtCv1dxwDZrkUbcD5Tkw/view?usp=drivesdk"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "1t8R2e_RFkey6a3aIELjnPPC7wYIvGrES",
+         "name": "امتحانات المواد الاساسية",
+         "kind": "folder",
+         "mimeType": "application/vnd.google-apps.folder",
+         "modifiedTime": "2026-10-18T16:35:09.458Z",
+         "webViewLink": "https://drive.google.com/drive/folders/1t8R2e_RFkey6a3aIELjnPPC7wYIvGrES",
+         "total_children": 4,
+         "children": [
+          {
+           "id": "1oejYC3gA1SoGpxxA0PZjPJnZvNGZmRXC",
+           "name": "اللغة الانجليزية",
+           "kind": "folder",
+           "mimeType": "application/vnd.google-apps.folder",
+           "modifiedTime": "2026-10-18T16:54:12.374Z",
+           "webViewLink": "https://drive.google.com/drive/folders/1oejYC3gA1SoGpxxA0PZjPJnZvNGZmRXC",
+           "total_children": 20,
+           "children": [
+            {
+             "id": "1PNoxZi01uSBs4ANGyTje6J9K_PZR7IW_",
+             "name": "إمتحان اللغه الإنجليزية 2026",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 2800425,
+             "modifiedTime": "2026-10-19T03:09:39.120Z",
+             "webViewLink": "https://drive.google.com/file/d/1PNoxZi01uSBs4ANGyTje6J9K_PZR7IW_/view?usp=drivesdk"
+            },
+            {
+             "id": "1aqYoXOKC1dZTk5zXa0d-y9HSwlrzHIsE",
+             "name": "امتحان الانجليزي 2024.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 873589,
+             "modifiedTime": "2026-10-19T03:06:56.561Z",
+             "webViewLink": "https://drive.google.com/file/d/1aqYoXOKC1dZTk5zXa0d-y9HSwlrzHIsE/view?usp=drivesdk"
+            },
+            {
+             "id": "1LK4Fu8KZ8FXXS8PaMKXg_Cl-BniRuzW6",
+             "name": "الاجابات_النموزجية_اللغة_العربية_2023_.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 4965945,
+             "modifiedTime": "2026-10-19T03:06:50.954Z",
+             "webViewLink": "https://drive.google.com/file/d/1LK4Fu8KZ8FXXS8PaMKXg_Cl-BniRuzW6/view?usp=drivesdk"
+            },
+            {
+             "id": "1gH1InRpZFn0YBno2k2ASsQ2kXd9LneiG",
+             "name": "إمتحان اللغة الإنجليزية 2022.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1758881,
+             "modifiedTime": "2026-10-19T03:06:44.253Z",
+             "webViewLink": "https://drive.google.com/file/d/1gH1InRpZFn0YBno2k2ASsQ2kXd9LneiG/view?usp=drivesdk"
+            },
+            {
+             "id": "1GU5lU50i6Hrlgcg_cK7orl5LWfWLOA9D",
+             "name": "إمتحان اللغة الإنجليزية 2021.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 3851440,
+             "modifiedTime": "2026-10-19T03:06:36.186Z",
+             "webViewLink": "https://drive.google.com/file/d/1GU5lU50i6Hrlgcg_cK7orl5LWfWLOA9D/view?usp=drivesdk"
+            },
+            {
+             "id": "1v0jiggOSP8bm_aZaIMHszsW3f0uBC5zC",
+             "name": "إمتحان اللغة الإنجليزية 2020.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 5467738,
+             "modifiedTime": "2026-10-19T03:06:30.622Z",
+             "webViewLink": "https://drive.google.com/file/d/1v0jiggOSP8bm_aZaIMHszsW3f0uBC5zC/view?usp=drivesdk"
+            },
+            {
+             "id": "1gtFhvEUy5_VRT02sCQOhhgpWabYaGnw2",
+             "name": "إمتحان اللغة الإنجليزية 2019.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1110688,
+             "modifiedTime": "2026-10-19T03:06:24.943Z",
+             "webViewLink": "https://drive.google.com/file/d/1gtFhvEUy5_VRT02sCQOhhgpWabYaGnw2/view?usp=drivesdk"
+            },
+            {
+             "id": "1zqrFGoO8mObEOFX4BC4m9ktBIHe3nqC7",
+             "name": "إمتحان اللغة الإنجليزية 2018.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1763427,
+             "modifiedTime": "2026-10-19T03:06:18.622Z",
+             "webViewLink": "https://drive.google.com/file/d/1zqrFGoO8mObEOFX4BC4m9ktBIHe3nqC7/view?usp=drivesdk"
+            },
+            {
+             "id": "1obr-YmrP4joe7rPtC9wip9h_0ShvH2gS",
+             "name": "إمتحان اللغة الإنجليزية 2017.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 5921002,
+             "modifiedTime": "2026-10-19T03:03:39.956Z",
+             "webViewLink": "https://drive.google.com/file/d/1obr-YmrP4joe7rPtC9wip9h_0ShvH2gS/view?usp=drivesdk"
+            },
+            {
+             "id": "1YwGSXuoZLrjp9m97ERhlTgruD8CajFB8",
+             "name": "إمتحان اللغة الإنجليزية 2016.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 4966390,
+             "modifiedTime": "2026-10-19T03:03:32.537Z",
+             "webViewLink": "https://drive.google.com/file/d/1YwGSXuoZLrjp9m97ERhlTgruD8CajFB8/view?usp=drivesdk"
+            },
+            {
+             "id": "1gw-pIwBYuRAPoceFc0_6SQcehjSmgnFP",
+             "name": "إمتحان اللغة الإنجليزية 2015.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1591941,
+             "modifiedTime": "2026-10-19T03:03:25.261Z",
+             "webViewLink": "https://drive.google.com/file/d/1gw-pIwBYuRAPoceFc0_6SQcehjSmgnFP/view?usp=drivesdk"
+            },
+            {
+             "id": "1HJBt6_FuBjPdqVUYL7hhQYV37fMrpygm",
+             "name": "إمتحان اللغة الإنجليزية 2014.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 2928104,
+             "modifiedTime": "2026-10-19T03:03:17.559Z",
+             "webViewLink": "https://drive.google.com/file/d/1HJBt6_FuBjPdqVUYL7hhQYV37fMrpygm/view?usp=drivesdk"
+            },
+            {
+             "id": "1kEd-nGefMo2tBcR3ogo8S1SMRixuPB4m",
+             "name": "إمتحان اللغة الإنجليزية 2013.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 4231196,
+             "modifiedTime": "2026-10-19T03:03:08.172Z",
+             "webViewLink": "https://drive.google.com/file/d/1kEd-nGefMo2tBcR3ogo8S1SMRixuPB4m/view?usp=drivesdk"
+            },
+            {
+             "id": "1po5eeTlDg5jvKML7BljJCGeHt2QVX38I",
+             "name": "إمتحان اللغة الإنجليزية 2012.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 3347526,
+             "modifiedTime": "2026-10-19T03:02:59.312Z",
+             "webViewLink": "https://drive.google.com/file/d/1po5eeTlDg5jvKML7BljJCGeHt2QVX38I/view?usp=drivesdk"
+            },
+            {
+             "id": "1kqauMLdV6Ha05KF_AbTPx8QFofdCvH9F",
+             "name": "إمتحان اللغة الإنجليزية 2011.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1355183,
+             "modifiedTime": "2026-10-19T03:02:50.245Z",
+             "webViewLink": "https://drive.google.com/file/d/1kqauMLdV6Ha05KF_AbTPx8QFofdCvH9F/view?usp=drivesdk"
+            },
+            {
+             "id": "1S-Czq-NFh2j98Aghevh-Me2S7ckDyCai",
+             "name": "إمتحان اللغة الإنجليزية 2005.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 2481449,
+             "modifiedTime": "2026-10-19T03:02:31.922Z",
+             "webViewLink": "https://drive.google.com/file/d/1S-Czq-NFh2j98Aghevh-Me2S7ckDyCai/view?usp=drivesdk"
+            },
+            {
+             "id": "1Lwetjpx9qeN5o6gSez4iHhG10frJ90HS",
+             "name": "إمتحان_اللغة_الإنجليزية_الورقة_الثانية_2004.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1647234,
+             "modifiedTime": "2026-10-19T03:02:20.287Z",
+             "webViewLink": "https://drive.google.com/file/d/1Lwetjpx9qeN5o6gSez4iHhG10frJ90HS/view?usp=drivesdk"
+            },
+            {
+             "id": "1SHjXjIsFZUKIQBGa072Y-fvXfMvTn2qt",
+             "name": "إمتحان_اللغة_الإنجليزية_الورقة_الأولى_2004.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 2539941,
+             "modifiedTime": "2026-10-19T03:01:56.426Z",
+             "webViewLink": "https://drive.google.com/file/d/1SHjXjIsFZUKIQBGa072Y-fvXfMvTn2qt/view?usp=drivesdk"
+            },
+            {
+             "id": "1Wwckfa0rpwPURBGrYiIW7ffdsgVfFdmz",
+             "name": "إمتحان_اللغة_الإنجليزية_الورقة_الثانية_2003.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1932242,
+             "modifiedTime": "2026-10-19T03:00:55.737Z",
+             "webViewLink": "https://drive.google.com/file/d/1Wwckfa0rpwPURBGrYiIW7ffdsgVfFdmz/view?usp=drivesdk"
+            },
+            {
+             "id": "1n7T1OOK1xbkuB_1fDuE2zw5vAgLxrOno",
+             "name": "إمتحان_اللغة_الإنجليزية_الورقة_الأولى_2003.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 3132447,
+             "modifiedTime": "2026-10-19T03:00:36.778Z",
+             "webViewLink": "https://drive.google.com/file/d/1n7T1OOK1xbkuB_1fDuE2zw5vAgLxrOno/view?usp=drivesdk"
+            }
+           ]
+          },
+          {
+           "id": "1AZrQgeulFbVFmRMNT65ECjYTDfqsbGpO",
+           "name": "اللغة العربية",
+           "kind": "folder",
+           "mimeType": "application/vnd.google-apps.folder",
+           "modifiedTime": "2026-10-18T16:54:03.764Z",
+           "webViewLink": "https://drive.google.com/drive/folders/1AZrQgeulFbVFmRMNT65ECjYTDfqsbGpO",
+           "total_children": 19,
+           "children": [
+            {
+             "id": "1-ShktstW2G9OVGw6V7GdguLixNQvLv3p",
+             "name": "إمتحان اللغة العربية 2026",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 3295221,
+             "modifiedTime": "2026-10-19T02:54:19.781Z",
+             "webViewLink": "https://drive.google.com/file/d/1-ShktstW2G9OVGw6V7GdguLixNQvLv3p/view?usp=drivesdk"
+            },
+            {
+             "id": "1Yd6Rjj1bcW3Fkc2wh5tTs7j6Xp3gXfrf",
+             "name": "امتحان العربي 2024.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 831797,
+             "modifiedTime": "2026-10-19T02:48:05.167Z",
+             "webViewLink": "https://drive.google.com/file/d/1Yd6Rjj1bcW3Fkc2wh5tTs7j6Xp3gXfrf/view?usp=drivesdk"
+            },
+            {
+             "id": "1-v3GdD9HmDADdSbEha53FAOPWfgPkBwd",
+             "name": "امتحان العربي 23  قناة  P _ F _ S.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 739077,
+             "modifiedTime": "2026-10-19T02:47:55.563Z",
+             "webViewLink": "https://drive.google.com/file/d/1-v3GdD9HmDADdSbEha53FAOPWfgPkBwd/view?usp=drivesdk"
+            },
+            {
+             "id": "16VWluwzeLNinEnPstYEGGgPWSCHgMedU",
+             "name": "إمتحان اللغة العربية 2022.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1771826,
+             "modifiedTime": "2026-10-19T02:47:46.107Z",
+             "webViewLink": "https://drive.google.com/file/d/16VWluwzeLNinEnPstYEGGgPWSCHgMedU/view?usp=drivesdk"
+            },
+            {
+             "id": "1LKlx8yCHLAnl1pKyfZ95V8MGIE9sY0WJ",
+             "name": "إمتحان اللغة العربية 2021.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 2678442,
+             "modifiedTime": "2026-10-19T02:47:37.649Z",
+             "webViewLink": "https://drive.google.com/file/d/1LKlx8yCHLAnl1pKyfZ95V8MGIE9sY0WJ/view?usp=drivesdk"
+            },
+            {
+             "id": "1ZVgyvL3wDQdr1wu7PrRkA2_onX6HICDP",
+             "name": "إمتحان اللغة العربية 2020.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 3611444,
+             "modifiedTime": "2026-10-19T02:47:28.072Z",
+             "webViewLink": "https://drive.google.com/file/d/1ZVgyvL3wDQdr1wu7PrRkA2_onX6HICDP/view?usp=drivesdk"
+            },
+            {
+             "id": "13oPwKFO1KfWlXUD2No5scu0FumVxe-uI",
+             "name": "إمتحان اللغة العربية 2019 (1).pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 804383,
+             "modifiedTime": "2026-10-19T02:47:08.056Z",
+             "webViewLink": "https://drive.google.com/file/d/13oPwKFO1KfWlXUD2No5scu0FumVxe-uI/view?usp=drivesdk"
+            },
+            {
+             "id": "1_aK2AIyPYDzr-VSq1XFGA4LwF_BIUGgU",
+             "name": "إمتحان اللغة العربية 2018.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1161889,
+             "modifiedTime": "2026-10-19T02:47:01.970Z",
+             "webViewLink": "https://drive.google.com/file/d/1_aK2AIyPYDzr-VSq1XFGA4LwF_BIUGgU/view?usp=drivesdk"
+            },
+            {
+             "id": "1-g-TrDK0pSdiyIWZzhc0NQNYUBQ13ESc",
+             "name": "إمتحان اللغة العربية 2017.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 3654204,
+             "modifiedTime": "2026-10-19T02:46:55.399Z",
+             "webViewLink": "https://drive.google.com/file/d/1-g-TrDK0pSdiyIWZzhc0NQNYUBQ13ESc/view?usp=drivesdk"
+            },
+            {
+             "id": "1Pa3P370YOFxHbWFNGjxhlwTTQ6u92LA5",
+             "name": "إمتحان اللغة العربية 2016.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 3907516,
+             "modifiedTime": "2026-10-19T02:41:24.885Z",
+             "webViewLink": "https://drive.google.com/file/d/1Pa3P370YOFxHbWFNGjxhlwTTQ6u92LA5/view?usp=drivesdk"
+            },
+            {
+             "id": "1bTc3_DV7NXsQ3ENhRtczi9UOIl28RVD1",
+             "name": "إمتحان اللغة العربية 2015.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1121435,
+             "modifiedTime": "2026-10-19T02:41:18.595Z",
+             "webViewLink": "https://drive.google.com/file/d/1bTc3_DV7NXsQ3ENhRtczi9UOIl28RVD1/view?usp=drivesdk"
+            },
+            {
+             "id": "1atpfyiJ7wUXhIH87BmG--qitGF4i825Q",
+             "name": "إمتحان اللغة العربية 2014.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 2003593,
+             "modifiedTime": "2026-10-19T02:41:12.415Z",
+             "webViewLink": "https://drive.google.com/file/d/1atpfyiJ7wUXhIH87BmG--qitGF4i825Q/view?usp=drivesdk"
+            },
+            {
+             "id": "1-YA-fxaAz0QYxODdZ5llBOeUaZwB7QSr",
+             "name": "إمتحان اللغة العربية 2013.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 3297116,
+             "modifiedTime": "2026-10-19T02:40:57.119Z",
+             "webViewLink": "https://drive.google.com/file/d/1-YA-fxaAz0QYxODdZ5llBOeUaZwB7QSr/view?usp=drivesdk"
+            },
+            {
+             "id": "1u0o_aulKRrfhn7PkBmDMvIc_23UNlNxE",
+             "name": "إمتحان اللغة العربية 2012.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 2713402,
+             "modifiedTime": "2026-10-19T02:40:49.052Z",
+             "webViewLink": "https://drive.google.com/file/d/1u0o_aulKRrfhn7PkBmDMvIc_23UNlNxE/view?usp=drivesdk"
+            },
+            {
+             "id": "1Uz5wh_uQvqyMlthOfH01JctbiO6NL4O3",
+             "name": "إمتحان اللغة العربية 2007.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 982597,
+             "modifiedTime": "2026-10-19T02:40:39.263Z",
+             "webViewLink": "https://drive.google.com/file/d/1Uz5wh_uQvqyMlthOfH01JctbiO6NL4O3/view?usp=drivesdk"
+            },
+            {
+             "id": "13PGitXOcXNjIeYvlXijc-YBslN_PA2-d",
+             "name": "إمتحان اللغة العربية 2006.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1388333,
+             "modifiedTime": "2026-10-19T02:40:29.510Z",
+             "webViewLink": "https://drive.google.com/file/d/13PGitXOcXNjIeYvlXijc-YBslN_PA2-d/view?usp=drivesdk"
+            },
+            {
+             "id": "1AV1ZbX4r9wvCjtzzxtB5F0fU8nwlV2lf",
+             "name": "إمتحان اللغة العربية 2005.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 2810179,
+             "modifiedTime": "2026-10-19T02:40:22.202Z",
+             "webViewLink": "https://drive.google.com/file/d/1AV1ZbX4r9wvCjtzzxtB5F0fU8nwlV2lf/view?usp=drivesdk"
+            },
+            {
+             "id": "1_0IlkdmVkDJW13R3ruoHB0zCBdUDyStF",
+             "name": "إمتحان_اللغة_العربية_الورقة_الأولى_2004.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1855671,
+             "modifiedTime": "2026-10-19T02:40:12.835Z",
+             "webViewLink": "https://drive.google.com/file/d/1_0IlkdmVkDJW13R3ruoHB0zCBdUDyStF/view?usp=drivesdk"
+            },
+            {
+             "id": "1LxqmIoK9KfrIHqSAMbNd8_FL0SMF9VlD",
+             "name": "إمتحان_اللغة_العربية_الورقة_الثانية_2003.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 2748268,
+             "modifiedTime": "2026-10-19T02:39:57.374Z",
+             "webViewLink": "https://drive.google.com/file/d/1LxqmIoK9KfrIHqSAMbNd8_FL0SMF9VlD/view?usp=drivesdk"
+            }
+           ]
+          },
+          {
+           "id": "1DyJlG154eQIFzrjecPou7PEVhaOMIIYL",
+           "name": "الرياضيات الأساسية",
+           "kind": "folder",
+           "mimeType": "application/vnd.google-apps.folder",
+           "modifiedTime": "2026-10-18T16:53:58.178Z",
+           "webViewLink": "https://drive.google.com/drive/folders/1DyJlG154eQIFzrjecPou7PEVhaOMIIYL",
+           "total_children": 0,
+           "children": []
+          },
+          {
+           "id": "1-AG2jui24ObFSxSpYkqZEMMfR7N-faU1",
+           "name": "التربية الاسلامية",
+           "kind": "folder",
+           "mimeType": "application/vnd.google-apps.folder",
+           "modifiedTime": "2026-10-18T16:53:35.113Z",
+           "webViewLink": "https://drive.google.com/drive/folders/1-AG2jui24ObFSxSpYkqZEMMfR7N-faU1",
+           "total_children": 20,
+           "children": [
+            {
+             "id": "1RxaWPts6A41mvwdvYGONrh8KMbz8UPQK",
+             "name": "إمتحان التربية الإسلامية 2026",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 3401621,
+             "modifiedTime": "2026-10-19T02:36:31.485Z",
+             "webViewLink": "https://drive.google.com/file/d/1RxaWPts6A41mvwdvYGONrh8KMbz8UPQK/view?usp=drivesdk"
+            },
+            {
+             "id": "1YnYA8msQebThffJ0igjOeQ_uIz1B17BO",
+             "name": "امتحان التربية الإسلامية 2024.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 925740,
+             "modifiedTime": "2026-10-19T02:33:41.875Z",
+             "webViewLink": "https://drive.google.com/file/d/1YnYA8msQebThffJ0igjOeQ_uIz1B17BO/view?usp=drivesdk"
+            },
+            {
+             "id": "1Fb6KrrUOuSTNa_Zkrx0cmHIMlJQCIJPr",
+             "name": "امتحان_التربية_الإسلامية_23_قناة_P_F_S.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 691823,
+             "modifiedTime": "2026-10-19T01:59:20.164Z",
+             "webViewLink": "https://drive.google.com/file/d/1Fb6KrrUOuSTNa_Zkrx0cmHIMlJQCIJPr/view?usp=drivesdk"
+            },
+            {
+             "id": "16MJMApm4NaTSTHHMpdnn8KM-TOaQKvUW",
+             "name": "إمتحان التربية الإسلامية 2022.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 748091,
+             "modifiedTime": "2026-10-19T01:59:11.568Z",
+             "webViewLink": "https://drive.google.com/file/d/16MJMApm4NaTSTHHMpdnn8KM-TOaQKvUW/view?usp=drivesdk"
+            },
+            {
+             "id": "1papbGe5ZYAApyytw_z4sFDMKBWcRjsYd",
+             "name": "إمتحان التربية الإسلامية 2021.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 2849719,
+             "modifiedTime": "2026-10-19T01:59:03.189Z",
+             "webViewLink": "https://drive.google.com/file/d/1papbGe5ZYAApyytw_z4sFDMKBWcRjsYd/view?usp=drivesdk"
+            },
+            {
+             "id": "1qK3gkdKjk6CjjeNzz5M8rGP7gzXL902_",
+             "name": "إمتحان التربية الإسلامية 2020.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 3351077,
+             "modifiedTime": "2026-10-19T01:58:55.953Z",
+             "webViewLink": "https://drive.google.com/file/d/1qK3gkdKjk6CjjeNzz5M8rGP7gzXL902_/view?usp=drivesdk"
+            },
+            {
+             "id": "12DD4_tcZJdRuUECdqVDP2n1ZobhCTp2I",
+             "name": "إمتحان التربية الإسلامية 2019.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 693928,
+             "modifiedTime": "2026-10-19T01:58:49.720Z",
+             "webViewLink": "https://drive.google.com/file/d/12DD4_tcZJdRuUECdqVDP2n1ZobhCTp2I/view?usp=drivesdk"
+            },
+            {
+             "id": "18hAPdCFs2DvYoHS208QPQaRuvF9mJTcZ",
+             "name": "إمتحان التربية الإسلامية 2018.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 962498,
+             "modifiedTime": "2026-10-19T01:58:42.855Z",
+             "webViewLink": "https://drive.google.com/file/d/18hAPdCFs2DvYoHS208QPQaRuvF9mJTcZ/view?usp=drivesdk"
+            },
+            {
+             "id": "1yi1ZevlWasY3YHu04S1_f8S4tpxpHEC8",
+             "name": "إمتحان التربية الإسلامية 2017.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 3331874,
+             "modifiedTime": "2026-10-19T01:58:35.069Z",
+             "webViewLink": "https://drive.google.com/file/d/1yi1ZevlWasY3YHu04S1_f8S4tpxpHEC8/view?usp=drivesdk"
+            },
+            {
+             "id": "18VQDNsoHk8fwdHPWzmxkO7_Ctp_tIV0_",
+             "name": "إمتحان التربية الإسلامية 2016.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 3094542,
+             "modifiedTime": "2026-10-19T01:58:28.093Z",
+             "webViewLink": "https://drive.google.com/file/d/18VQDNsoHk8fwdHPWzmxkO7_Ctp_tIV0_/view?usp=drivesdk"
+            },
+            {
+             "id": "1Uk05RW9Z-8qm4G-5jVOxCldQlwRoowq-",
+             "name": "إمتحان التربية الإسلامية 2015.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 865360,
+             "modifiedTime": "2026-10-19T01:58:19.580Z",
+             "webViewLink": "https://drive.google.com/file/d/1Uk05RW9Z-8qm4G-5jVOxCldQlwRoowq-/view?usp=drivesdk"
+            },
+            {
+             "id": "1xCNFvs-JT0TOUbUCaKwM8RjjlYWaN_E_",
+             "name": "إمتحان التربية الإسلامية 2014.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1552558,
+             "modifiedTime": "2026-10-19T01:58:11.262Z",
+             "webViewLink": "https://drive.google.com/file/d/1xCNFvs-JT0TOUbUCaKwM8RjjlYWaN_E_/view?usp=drivesdk"
+            },
+            {
+             "id": "1IKlGm1i2_zvw_ccb9WK2oeBwd3_FXQyr",
+             "name": "إمتحان التربية الإسلامية 2013.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 2568988,
+             "modifiedTime": "2026-10-19T01:57:46.341Z",
+             "webViewLink": "https://drive.google.com/file/d/1IKlGm1i2_zvw_ccb9WK2oeBwd3_FXQyr/view?usp=drivesdk"
+            },
+            {
+             "id": "1pC7D0QGxQ0L4Al7ctBcziLtZMXGB0jfL",
+             "name": "إمتحان التربية الإسلامية 2012.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1856631,
+             "modifiedTime": "2026-10-19T01:57:23.551Z",
+             "webViewLink": "https://drive.google.com/file/d/1pC7D0QGxQ0L4Al7ctBcziLtZMXGB0jfL/view?usp=drivesdk"
+            },
+            {
+             "id": "1dkCBaLvc_wjrzmKWT6UV9XKDx7w1XjSN",
+             "name": "إمتحان التربية الأسلامية 2011.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1259746,
+             "modifiedTime": "2026-10-19T01:57:12.969Z",
+             "webViewLink": "https://drive.google.com/file/d/1dkCBaLvc_wjrzmKWT6UV9XKDx7w1XjSN/view?usp=drivesdk"
+            },
+            {
+             "id": "1T_m5ZCdiesRzXU7ljkBXvMolkFShsjiz",
+             "name": "إمتحان التربية الإسلامية 2006.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1076744,
+             "modifiedTime": "2026-10-19T01:56:57.974Z",
+             "webViewLink": "https://drive.google.com/file/d/1T_m5ZCdiesRzXU7ljkBXvMolkFShsjiz/view?usp=drivesdk"
+            },
+            {
+             "id": "1kCaIfr-bl4XghK0SRNveOaNNlosul96s",
+             "name": "إمتحان التربية الإسلامية 2005.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1668975,
+             "modifiedTime": "2026-10-19T01:56:35.870Z",
+             "webViewLink": "https://drive.google.com/file/d/1kCaIfr-bl4XghK0SRNveOaNNlosul96s/view?usp=drivesdk"
+            },
+            {
+             "id": "131g7-eIs0S2HP1zlQhsTU67Bq_1asVho",
+             "name": "إمتحان التربية الإسلامية 2004.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 2026832,
+             "modifiedTime": "2026-10-19T01:56:25.273Z",
+             "webViewLink": "https://drive.google.com/file/d/131g7-eIs0S2HP1zlQhsTU67Bq_1asVho/view?usp=drivesdk"
+            },
+            {
+             "id": "1ldVo0peUnuV-PFsHLkP13A1QPHdlM28A",
+             "name": "إمتحان_التربية_الإسلامية_الورقة_الخاصة_2004.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 1437294,
+             "modifiedTime": "2026-10-19T01:56:09.278Z",
+             "webViewLink": "https://drive.google.com/file/d/1ldVo0peUnuV-PFsHLkP13A1QPHdlM28A/view?usp=drivesdk"
+            },
+            {
+             "id": "1Ul0DQpT6YIY6h_1zf3e6YlmjvmuoYK5O",
+             "name": "إمتحان التربية الإسلامية 2003.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 2194536,
+             "modifiedTime": "2026-10-19T01:55:52.619Z",
+             "webViewLink": "https://drive.google.com/file/d/1Ul0DQpT6YIY6h_1zf3e6YlmjvmuoYK5O/view?usp=drivesdk"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "secondary-grade-1-cat-4",
+       "name": "الكتب الدراسية",
+       "drive_folder_id": "1HjKVb_adJ381tIjXj02mchN2ARnHromA",
+       "items": [
+        {
+         "id": "1Bkb2W9Gmu0G4-R4iTkA8R56XZ8IXtL_j",
+         "name": "حلول تمارين الكتب",
+         "kind": "folder",
+         "mimeType": "application/vnd.google-apps.folder",
+         "modifiedTime": "2026-10-18T19:08:02.906Z",
+         "webViewLink": "https://drive.google.com/drive/folders/1Bkb2W9Gmu0G4-R4iTkA8R56XZ8IXtL_j",
+         "total_children": 3,
+         "children": [
+          {
+           "id": "1nfUF4RcJr-VwpY_1ggZUL-BZ7sD150bg",
+           "name": "حلول تمارين الكتب المواد الأساسية",
+           "kind": "folder",
+           "mimeType": "application/vnd.google-apps.folder",
+           "modifiedTime": "2026-10-19T01:45:36.183Z",
+           "webViewLink": "https://drive.google.com/drive/folders/1nfUF4RcJr-VwpY_1ggZUL-BZ7sD150bg",
+           "total_children": 2,
+           "children": [
+            {
+             "id": "10Xnww8NWHUPyyMovKZI1x5aXCt2AOa1Q",
+             "name": "حلول تمارين ¦ الأدب والمُطالعة.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 4270159,
+             "modifiedTime": "2026-10-19T01:46:57.912Z",
+             "webViewLink": "https://drive.google.com/file/d/10Xnww8NWHUPyyMovKZI1x5aXCt2AOa1Q/view?usp=drivesdk"
+            },
+            {
+             "id": "1OOOjdCfmjn7VqV_Hcz-UgeH01Dyr93f8",
+             "name": "حل تمارين كتاب التربيه الاسلاميه.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 2755983,
+             "modifiedTime": "2026-10-19T01:46:45.133Z",
+             "webViewLink": "https://drive.google.com/file/d/1OOOjdCfmjn7VqV_Hcz-UgeH01Dyr93f8/view?usp=drivesdk"
+            }
+           ]
+          },
+          {
+           "id": "1DNKQ8JDGVV5apBJ-sAx99184Ho3FHbE4",
+           "name": "حلول تمارين الكتب المساق العلمي",
+           "kind": "folder",
+           "mimeType": "application/vnd.google-apps.folder",
+           "modifiedTime": "2026-10-19T01:44:11.634Z",
+           "webViewLink": "https://drive.google.com/drive/folders/1DNKQ8JDGVV5apBJ-sAx99184Ho3FHbE4",
+           "total_children": 6,
+           "children": [
+            {
+             "id": "1K7SDZf82zPtfeSPQrY0pfdFdgcJI_1RQ",
+             "name": "إجابات_تمارين_كتاب_علوم_الحاسوب_إمتحانات_وأوراق_عمل_الشهادة_السودانية (1).pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 3072240,
+             "modifiedTime": "2026-10-19T01:42:00.168Z",
+             "webViewLink": "https://drive.google.com/file/d/1K7SDZf82zPtfeSPQrY0pfdFdgcJI_1RQ/view?usp=drivesdk"
+            },
+            {
+             "id": "1LNGppnBzXKcXrdAgGwyTUfW7qrxXXP89",
+             "name": "حل_تمارين_فيزياء_ثالث_ثانوي٠أبومزن_ومحمد_الكرار_و_أ٠محجوب_مضوي_3.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 12027236,
+             "modifiedTime": "2026-10-19T01:41:52.699Z",
+             "webViewLink": "https://drive.google.com/file/d/1LNGppnBzXKcXrdAgGwyTUfW7qrxXXP89/view?usp=drivesdk"
+            },
+            {
+             "id": "1ibPmcwvWWcEqhUYbW9skkftwHCtXWlkr",
+             "name": "حلول_تمارين_كتاب_الرياضيات_المتخصصة_الثاني1 (2).pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 13810845,
+             "modifiedTime": "2026-10-19T01:41:44.725Z",
+             "webViewLink": "https://drive.google.com/file/d/1ibPmcwvWWcEqhUYbW9skkftwHCtXWlkr/view?usp=drivesdk"
+            },
+            {
+             "id": "1ZtsCr1V_Z35sN8Zx0NW7sv-UjK4Ls0BT",
+             "name": "حل تمارين الكتاب الاول متخصصه (1) (2).pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 3482218,
+             "modifiedTime": "2026-10-19T01:41:33.500Z",
+             "webViewLink": "https://drive.google.com/file/d/1ZtsCr1V_Z35sN8Zx0NW7sv-UjK4Ls0BT/view?usp=drivesdk"
+            },
+            {
+             "id": "1e2OJYHZXBmmKPZbpXHTSLc_SyEGb512_",
+             "name": "حل تدريبات كتاب الكيمياء (1).pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 29175521,
+             "modifiedTime": "2026-10-19T01:41:24.379Z",
+             "webViewLink": "https://drive.google.com/file/d/1e2OJYHZXBmmKPZbpXHTSLc_SyEGb512_/view?usp=drivesdk"
+            },
+            {
+             "id": "1YNLx8XaU5G-GK3tod8wKKQ7j9-75NT_k",
+             "name": "حل تدريبات الوحدة 1و3كتاب الأحياء (1).pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 731050,
+             "modifiedTime": "2026-10-19T01:41:16.240Z",
+             "webViewLink": "https://drive.google.com/file/d/1YNLx8XaU5G-GK3tod8wKKQ7j9-75NT_k/view?usp=drivesdk"
+            }
+           ]
+          },
+          {
+           "id": "1ptGdyZ0DhWPWOxSo1JVnk6IFCSxN-I5o",
+           "name": "حلول تمارين الكتب المساق الادبي",
+           "kind": "folder",
+           "mimeType": "application/vnd.google-apps.folder",
+           "modifiedTime": "2026-10-19T01:43:14.917Z",
+           "webViewLink": "https://drive.google.com/drive/folders/1ptGdyZ0DhWPWOxSo1JVnk6IFCSxN-I5o",
+           "total_children": 0,
+           "children": []
+          }
+         ]
+        },
+        {
+         "id": "1TCZlhm1odq7sWljKJqGZGX7uNPEZ7EaH",
+         "name": "كتب المواد العلمية",
+         "kind": "folder",
+         "mimeType": "application/vnd.google-apps.folder",
+         "modifiedTime": "2026-10-18T16:53:11.259Z",
+         "webViewLink": "https://drive.google.com/drive/folders/1TCZlhm1odq7sWljKJqGZGX7uNPEZ7EaH",
+         "total_children": 7,
+         "children": [
+          {
+           "id": "1MU-7R6aamVFkm9qsilA8zd6epTR1u-AF",
+           "name": "كتاب الفيزياء.pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 21231759,
+           "modifiedTime": "2026-10-18T23:42:16.834Z",
+           "webViewLink": "https://drive.google.com/file/d/1MU-7R6aamVFkm9qsilA8zd6epTR1u-AF/view?usp=drivesdk"
+          },
+          {
+           "id": "116Fijzi808QoKvLvZr5unDgsd1VUxG7f",
+           "name": "كتاب علوم الحاسوب (1).pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 14146595,
+           "modifiedTime": "2026-10-18T20:29:28.934Z",
+           "webViewLink": "https://drive.google.com/file/d/116Fijzi808QoKvLvZr5unDgsd1VUxG7f/view?usp=drivesdk"
+          },
+          {
+           "id": "1OaNy2_NodRYGI9V0SS_lVJ9O7OeJuN-I",
+           "name": "‎⁨كتاب العلوم الهندسية⁩ (1).pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 18497770,
+           "modifiedTime": "2026-10-18T20:29:21.456Z",
+           "webViewLink": "https://drive.google.com/file/d/1OaNy2_NodRYGI9V0SS_lVJ9O7OeJuN-I/view?usp=drivesdk"
+          },
+          {
+           "id": "1Zk1bHIeWR_H55SHAuDuvaBVMAft_hJqU",
+           "name": "كتاب الرياضيات المتخصصة (2) (1).pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 12464404,
+           "modifiedTime": "2026-10-18T20:29:10.238Z",
+           "webViewLink": "https://drive.google.com/file/d/1Zk1bHIeWR_H55SHAuDuvaBVMAft_hJqU/view?usp=drivesdk"
+          },
+          {
+           "id": "1UGHTH57-rSJ_q8WAkHo4Cyzigmu_j5yZ",
+           "name": "كتاب الرياضيات المتخصصة (1) (1).pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 12436863,
+           "modifiedTime": "2026-10-18T20:29:02.442Z",
+           "webViewLink": "https://drive.google.com/file/d/1UGHTH57-rSJ_q8WAkHo4Cyzigmu_j5yZ/view?usp=drivesdk"
+          },
+          {
+           "id": "13H_xpPHCPUUmE_X-3jUBTjD72W9Wa8aJ",
+           "name": "كتاب_الكيمياء_صف_ثالث_المعدل (1) (2).pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 9482362,
+           "modifiedTime": "2026-10-18T20:28:53.197Z",
+           "webViewLink": "https://drive.google.com/file/d/13H_xpPHCPUUmE_X-3jUBTjD72W9Wa8aJ/view?usp=drivesdk"
+          },
+          {
+           "id": "1LDsWg86f20cNbw824oFbSE-HT6X1mzT6",
+           "name": "كتاب الأحياء (1).pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 28054517,
+           "modifiedTime": "2026-10-18T20:28:45.678Z",
+           "webViewLink": "https://drive.google.com/file/d/1LDsWg86f20cNbw824oFbSE-HT6X1mzT6/view?usp=drivesdk"
+          }
+         ]
+        },
+        {
+         "id": "1fTgq9WXJ2xWtWFKbLPjEkkLC4NV08h6o",
+         "name": "كتب المواد الأدبية",
+         "kind": "folder",
+         "mimeType": "application/vnd.google-apps.folder",
+         "modifiedTime": "2026-10-18T16:53:02.200Z",
+         "webViewLink": "https://drive.google.com/drive/folders/1fTgq9WXJ2xWtWFKbLPjEkkLC4NV08h6o",
+         "total_children": 6,
+         "children": [
+          {
+           "id": "1DQsC5S2hpWHgR8HUdMwDcUrSrwNW802F",
+           "name": "اداب لغه انكليزية",
+           "kind": "folder",
+           "mimeType": "application/vnd.google-apps.folder",
+           "modifiedTime": "2026-10-23T02:49:56.542Z",
+           "webViewLink": "https://drive.google.com/drive/folders/1DQsC5S2hpWHgR8HUdMwDcUrSrwNW802F",
+           "total_children": 0,
+           "children": []
+          },
+          {
+           "id": "15SLvOf8nCPfcTfDIqN60RabVZM0r49N2",
+           "name": "الفنون والتصميم",
+           "kind": "folder",
+           "mimeType": "application/vnd.google-apps.folder",
+           "modifiedTime": "2026-10-23T02:49:21.647Z",
+           "webViewLink": "https://drive.google.com/drive/folders/15SLvOf8nCPfcTfDIqN60RabVZM0r49N2",
+           "total_children": 1,
+           "children": [
+            {
+             "id": "12e_TN0cTnfeAUe0ap2iSmW3gdCu6j1ik",
+             "name": "الفنون والتصميم - ثالث ثانوي.pdf",
+             "kind": "file",
+             "mimeType": "application/pdf",
+             "size": 138996558,
+             "modifiedTime": "2026-10-23T02:55:17.112Z",
+             "webViewLink": "https://drive.google.com/file/d/12e_TN0cTnfeAUe0ap2iSmW3gdCu6j1ik/view?usp=drivesdk"
+            }
+           ]
+          },
+          {
+           "id": "1AIzQhYZJsWEz0mUmaMX3aKzWcjldAg65",
+           "name": "كتاب الرياضيات الأساسية (1).pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 11573233,
+           "modifiedTime": "2026-10-18T23:53:15.138Z",
+           "webViewLink": "https://drive.google.com/file/d/1AIzQhYZJsWEz0mUmaMX3aKzWcjldAg65/view?usp=drivesdk"
+          },
+          {
+           "id": "1TNRAIeGMUTUq00yw5Y4zLUyF0PAoHL_T",
+           "name": "كتاب التاريخ.pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 33051286,
+           "modifiedTime": "2026-10-18T23:53:07.939Z",
+           "webViewLink": "https://drive.google.com/file/d/1TNRAIeGMUTUq00yw5Y4zLUyF0PAoHL_T/view?usp=drivesdk"
+          },
+          {
+           "id": "1N-GF0GekInJo3K_t-qlA6XbhqEorwsli",
+           "name": "كتاب_الدراسات_الإسلامية_اختيارى (1).pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 13031225,
+           "modifiedTime": "2026-10-18T23:52:56.415Z",
+           "webViewLink": "https://drive.google.com/file/d/1N-GF0GekInJo3K_t-qlA6XbhqEorwsli/view?usp=drivesdk"
+          },
+          {
+           "id": "1D4U9F4TNolUnGnW1Sf-UnxoP8AyZ_L-V",
+           "name": "كتاب الجغرافيا.pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 18385901,
+           "modifiedTime": "2026-10-18T23:52:47.563Z",
+           "webViewLink": "https://drive.google.com/file/d/1D4U9F4TNolUnGnW1Sf-UnxoP8AyZ_L-V/view?usp=drivesdk"
+          }
+         ]
+        },
+        {
+         "id": "1jRO4zKzQVxd7T-iMd6zvz9agyNidAKAF",
+         "name": "كتب المواد الاساسية",
+         "kind": "folder",
+         "mimeType": "application/vnd.google-apps.folder",
+         "modifiedTime": "2026-10-18T16:52:51.996Z",
+         "webViewLink": "https://drive.google.com/drive/folders/1jRO4zKzQVxd7T-iMd6zvz9agyNidAKAF",
+         "total_children": 8,
+         "children": [
+          {
+           "id": "1Jl0L5PubFof9Gb6vi640tlpFy0Ahw51g",
+           "name": "كتاب المطالعة والأدب.pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 19682559,
+           "modifiedTime": "2026-10-18T19:39:31.872Z",
+           "webViewLink": "https://drive.google.com/file/d/1Jl0L5PubFof9Gb6vi640tlpFy0Ahw51g/view?usp=drivesdk"
+          },
+          {
+           "id": "1Jsh0WeVC3yS6foDGLbvGsJsa1vGd-npM",
+           "name": "كتاب البلاغة والتعبير.pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 10247389,
+           "modifiedTime": "2026-10-18T19:39:23.964Z",
+           "webViewLink": "https://drive.google.com/file/d/1Jsh0WeVC3yS6foDGLbvGsJsa1vGd-npM/view?usp=drivesdk"
+          },
+          {
+           "id": "1BI-h5RFMi2hQJx0Hzdh4tJy3vbKxExAU",
+           "name": "كتاب قواعد النحو.pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 13357286,
+           "modifiedTime": "2026-10-18T19:32:00.090Z",
+           "webViewLink": "https://drive.google.com/file/d/1BI-h5RFMi2hQJx0Hzdh4tJy3vbKxExAU/view?usp=drivesdk"
+          },
+          {
+           "id": "1Hwoq94xPH9iSGAxC-wzsERWRyw_uCBWJ",
+           "name": "Things Fall Apart.pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 8205537,
+           "modifiedTime": "2026-10-18T19:30:06.665Z",
+           "webViewLink": "https://drive.google.com/file/d/1Hwoq94xPH9iSGAxC-wzsERWRyw_uCBWJ/view?usp=drivesdk"
+          },
+          {
+           "id": "1AY9sYFAkdXABt1tJkOVPv_bGO7FFPc2Q",
+           "name": "Our Mutual Friend.pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 7006795,
+           "modifiedTime": "2026-10-18T19:28:57.928Z",
+           "webViewLink": "https://drive.google.com/file/d/1AY9sYFAkdXABt1tJkOVPv_bGO7FFPc2Q/view?usp=drivesdk"
+          },
+          {
+           "id": "1zOvkZu3aZuLtH8yqzD60h1KHwwZs5V9Y",
+           "name": "treasure island (1).pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 9178064,
+           "modifiedTime": "2026-10-18T19:28:49.466Z",
+           "webViewLink": "https://drive.google.com/file/d/1zOvkZu3aZuLtH8yqzD60h1KHwwZs5V9Y/view?usp=drivesdk"
+          },
+          {
+           "id": "1596xYWwEkZ0evx2T0cbQMMWMJ1Di-khO",
+           "name": "كتاب اللغة الانجليزية (1).pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 18925920,
+           "modifiedTime": "2026-10-18T19:24:11.478Z",
+           "webViewLink": "https://drive.google.com/file/d/1596xYWwEkZ0evx2T0cbQMMWMJ1Di-khO/view?usp=drivesdk"
+          },
+          {
+           "id": "1nedKNr-64uq_qeDxJWoJNdkV7udtcuRp",
+           "name": "التربية_الاسلامية_الطبعة_الثالثة_٢٠١٨.pdf",
+           "kind": "file",
+           "mimeType": "application/pdf",
+           "size": 63765719,
+           "modifiedTime": "2026-10-18T19:12:58.229Z",
+           "webViewLink": "https://drive.google.com/file/d/1nedKNr-64uq_qeDxJWoJNdkV7udtcuRp/view?usp=drivesdk"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "secondary-grade-2",
+     "name": "الصف الثاني ثانوي",
+     "drive_folder_id": "1OQuoDFadJ0I7MZoc7ef0hMQgpHUrq_Yq",
+     "categories": [
+      {
+       "id": "secondary-grade-2-cat-1",
+       "name": "الكتب الدراسية",
+       "drive_folder_id": "1OQuoDFadJ0I7MZoc7ef0hMQgpHUrq_Yq",
+       "source_note": "ملفات مباشرة داخل مجلد الصف في Drive؛ لا توجد مجلدات فرعية لهذا الصف",
+       "items": [
+        {
+         "id": "1s_faCopQjSdMXXurYZtQ8mQTaHZyc8dM",
+         "name": "اللغة العربية الخاصة - ثاني ثانوي.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 3260489,
+         "modifiedTime": "2026-10-30T21:44:19.173Z",
+         "webViewLink": "https://drive.google.com/file/d/1s_faCopQjSdMXXurYZtQ8mQTaHZyc8dM/view?usp=drivesdk"
+        },
+        {
+         "id": "1I-mklrdli-0W4vxUXyznPjTZxvU8qdrh",
+         "name": "العلوم التجارية - ثاني ثانوي.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 1205292,
+         "modifiedTime": "2026-10-30T21:44:11.823Z",
+         "webViewLink": "https://drive.google.com/file/d/1I-mklrdli-0W4vxUXyznPjTZxvU8qdrh/view?usp=drivesdk"
+        },
+        {
+         "id": "1B3pxaVQP2p3MBqGK2bR0xbGgGUtT5y_6",
+         "name": "إنتاج زراعي وحيواني - ثاني ثانوي.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 11956940,
+         "modifiedTime": "2026-10-30T21:44:02.784Z",
+         "webViewLink": "https://drive.google.com/file/d/1B3pxaVQP2p3MBqGK2bR0xbGgGUtT5y_6/view?usp=drivesdk"
+        },
+        {
+         "id": "1zEjW0B_Eea4GfurqVKm2sn1977TOWBfg",
+         "name": "الفنون والتصميم - ثاني ثانوي.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 5326942,
+         "modifiedTime": "2026-10-30T21:43:56.237Z",
+         "webViewLink": "https://drive.google.com/file/d/1zEjW0B_Eea4GfurqVKm2sn1977TOWBfg/view?usp=drivesdk"
+        },
+        {
+         "id": "1cUM0CdrjvIcxLIeQeXyGFGeeKNkxchiW",
+         "name": "العلوم الأسرية - ثاني ثانوي.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 2093092,
+         "modifiedTime": "2026-10-30T21:43:50.466Z",
+         "webViewLink": "https://drive.google.com/file/d/1cUM0CdrjvIcxLIeQeXyGFGeeKNkxchiW/view?usp=drivesdk"
+        },
+        {
+         "id": "1CI6WhZxsnKBj3EVriLm4-a4jwpvd_7PI",
+         "name": "العلوم العسكرية - ثاني ثانوي.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 3116909,
+         "modifiedTime": "2026-10-30T21:43:43.322Z",
+         "webViewLink": "https://drive.google.com/file/d/1CI6WhZxsnKBj3EVriLm4-a4jwpvd_7PI/view?usp=drivesdk"
+        },
+        {
+         "id": "11CPL7DzDGjiUyg8341Iy-onqH1UjTH9m",
+         "name": "العلوم الهندسية - ثاني ثانوي.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 5173946,
+         "modifiedTime": "2026-10-30T21:43:36.535Z",
+         "webViewLink": "https://drive.google.com/file/d/11CPL7DzDGjiUyg8341Iy-onqH1UjTH9m/view?usp=drivesdk"
+        },
+        {
+         "id": "1QA7M-IPf5OWC7wN4r4MjBLUNnzrPRSJm",
+         "name": "علوم الحاسوب - ثاني ثانوي.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 785121,
+         "modifiedTime": "2026-10-30T21:43:25.499Z",
+         "webViewLink": "https://drive.google.com/file/d/1QA7M-IPf5OWC7wN4r4MjBLUNnzrPRSJm/view?usp=drivesdk"
+        },
+        {
+         "id": "12zXUygGKyVe0j_E1UdfIkz-hiSAIi3ML",
+         "name": "الأحياء - ثاني ثانوي.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 14727393,
+         "modifiedTime": "2026-10-30T21:43:12.442Z",
+         "webViewLink": "https://drive.google.com/file/d/12zXUygGKyVe0j_E1UdfIkz-hiSAIi3ML/view?usp=drivesdk"
+        },
+        {
+         "id": "1z-z4mQu2nmQCYSoXKJpDLRBBMT79XPue",
+         "name": "الجغرافيا - ثاني ثانوي.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 65539736,
+         "modifiedTime": "2026-10-30T21:43:04.038Z",
+         "webViewLink": "https://drive.google.com/file/d/1z-z4mQu2nmQCYSoXKJpDLRBBMT79XPue/view?usp=drivesdk"
+        },
+        {
+         "id": "17F_-O8wyKsvSvN1rv9gw8A6Oby8wdw0B",
+         "name": "التاريخ - ثاني ثانوي.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 16274033,
+         "modifiedTime": "2026-10-30T21:42:54.813Z",
+         "webViewLink": "https://drive.google.com/file/d/17F_-O8wyKsvSvN1rv9gw8A6Oby8wdw0B/view?usp=drivesdk"
+        },
+        {
+         "id": "1s5etI0WLv-SaP15IT5n9P3WI2MfsT8tp",
+         "name": "الكيمياء - ثاني ثانوي.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 7676246,
+         "modifiedTime": "2026-10-30T21:42:44.970Z",
+         "webViewLink": "https://drive.google.com/file/d/1s5etI0WLv-SaP15IT5n9P3WI2MfsT8tp/view?usp=drivesdk"
+        },
+        {
+         "id": "1PekEKD7KZOZDczgk11LB_uwNarr8Ceri",
+         "name": "الفيزياء - ثاني ثانوي.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 16613539,
+         "modifiedTime": "2026-10-30T21:42:34.818Z",
+         "webViewLink": "https://drive.google.com/file/d/1PekEKD7KZOZDczgk11LB_uwNarr8Ceri/view?usp=drivesdk"
+        },
+        {
+         "id": "1rKu8WNm5_mZA3dC1oSsxg0_tS7Z6vnep",
+         "name": "اللغة الإنجليزية Spine5.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 2879388,
+         "modifiedTime": "2026-10-30T21:42:25.368Z",
+         "webViewLink": "https://drive.google.com/file/d/1rKu8WNm5_mZA3dC1oSsxg0_tS7Z6vnep/view?usp=drivesdk"
+        },
+        {
+         "id": "1lxSpCn3g71w4UxkPQXGFLp7SmEgWBquB",
+         "name": "الرياضيات - ثاني ثانوي.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 23217020,
+         "modifiedTime": "2026-10-30T21:42:18.014Z",
+         "webViewLink": "https://drive.google.com/file/d/1lxSpCn3g71w4UxkPQXGFLp7SmEgWBquB/view?usp=drivesdk"
+        },
+        {
+         "id": "1vDaNk8OqQuRjLrH2ZeBoVsod7gGwUrZC",
+         "name": "البلاغة والتعبير - ثاني ثانوي.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 88773749,
+         "modifiedTime": "2026-10-30T21:41:26.650Z",
+         "webViewLink": "https://drive.google.com/file/d/1vDaNk8OqQuRjLrH2ZeBoVsod7gGwUrZC/view?usp=drivesdk"
+        },
+        {
+         "id": "16jQythuKOHjeLOIgHNAG_0YXMadWOBTg",
+         "name": "قواعد نحو - ثاني ثانوي.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 84706807,
+         "modifiedTime": "2026-10-30T21:41:18.682Z",
+         "webViewLink": "https://drive.google.com/file/d/16jQythuKOHjeLOIgHNAG_0YXMadWOBTg/view?usp=drivesdk"
+        },
+        {
+         "id": "1XUDa4TxLpDPwSCw61GqSid-TUdl2XWi9",
+         "name": "المطالعة والأدب - ثاني ثانوي.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 12869543,
+         "modifiedTime": "2026-10-30T21:41:08.694Z",
+         "webViewLink": "https://drive.google.com/file/d/1XUDa4TxLpDPwSCw61GqSid-TUdl2XWi9/view?usp=drivesdk"
+        },
+        {
+         "id": "1jL6NLhWVkaOwcfNgUPcB_9e1RvtW2ydt",
+         "name": "الدراسات الإسلامية - ثاني ثانوي.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 5877369,
+         "modifiedTime": "2026-10-30T21:41:00.540Z",
+         "webViewLink": "https://drive.google.com/file/d/1jL6NLhWVkaOwcfNgUPcB_9e1RvtW2ydt/view?usp=drivesdk"
+        },
+        {
+         "id": "1V5EAvmS3c8ckGTEX2wuqoK2joKxBsGrt",
+         "name": "القراّن الكريم - ثاني ثانوي.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 31019980,
+         "modifiedTime": "2026-10-30T21:40:51.448Z",
+         "webViewLink": "https://drive.google.com/file/d/1V5EAvmS3c8ckGTEX2wuqoK2joKxBsGrt/view?usp=drivesdk"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "secondary-grade-3",
+     "name": "الصف الاول ثانوي",
+     "drive_folder_id": "1H8eFsomPIIe42_ousI6FgtgPrnK-rPdv",
+     "categories": [
+      {
+       "id": "secondary-grade-3-cat-1",
+       "name": "الكتب الدراسية",
+       "drive_folder_id": "1H8eFsomPIIe42_ousI6FgtgPrnK-rPdv",
+       "source_note": "ملفات مباشرة داخل مجلد الصف في Drive؛ لا توجد مجلدات فرعية لهذا الصف",
+       "items": [
+        {
+         "id": "1zNLxItzuYDEw7_tUjfSmG9ZBoTcTHyzj",
+         "name": "مقرر الأحياء أول ثانوي الجديد.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 18285181,
+         "modifiedTime": "2026-10-30T12:57:45.782Z",
+         "webViewLink": "https://drive.google.com/file/d/1zNLxItzuYDEw7_tUjfSmG9ZBoTcTHyzj/view?usp=drivesdk"
+        },
+        {
+         "id": "1XIF26X7BjBC0tevEJZDu10lEHNOmg_iJ",
+         "name": "التربية_الوطنية_اول_ثانويpdf_251205_202141_251213_220002.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 4378181,
+         "modifiedTime": "2026-10-30T12:57:39.472Z",
+         "webViewLink": "https://drive.google.com/file/d/1XIF26X7BjBC0tevEJZDu10lEHNOmg_iJ/view?usp=drivesdk"
+        },
+        {
+         "id": "1GZ6u5X5fc4siM5fLCmqq30SiyngKYU8x",
+         "name": "ريادة_الاعمال_اول_ثانويpdf_251205_202050_251213_215840.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 3285805,
+         "modifiedTime": "2026-10-30T12:57:33.785Z",
+         "webViewLink": "https://drive.google.com/file/d/1GZ6u5X5fc4siM5fLCmqq30SiyngKYU8x/view?usp=drivesdk"
+        },
+        {
+         "id": "178W4kVWqH9VlnqjDZhpo4uN-8ABoVXJa",
+         "name": "pdf_كتاب_التاريخ_صف_اول_ثانوي_251213_215644.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 27065238,
+         "modifiedTime": "2026-10-30T12:57:26.982Z",
+         "webViewLink": "https://drive.google.com/file/d/178W4kVWqH9VlnqjDZhpo4uN-8ABoVXJa/view?usp=drivesdk"
+        },
+        {
+         "id": "1BUxJDGGXmeqTIUBx6ouX0nK6F5rpCkQM",
+         "name": "التربية_الإسلامية_الصف_الأول_ثانوي_251213_215445.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 19087854,
+         "modifiedTime": "2026-10-30T12:57:21.191Z",
+         "webViewLink": "https://drive.google.com/file/d/1BUxJDGGXmeqTIUBx6ouX0nK6F5rpCkQM/view?usp=drivesdk"
+        },
+        {
+         "id": "1cN2E9rZ2lJcv7yfkL7Zn4544w_SVoDlC",
+         "name": "مقرر_اللغة_العربية_الصف_الأول_ثانوي_الجديد.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 4261992,
+         "modifiedTime": "2026-10-30T12:57:11.853Z",
+         "webViewLink": "https://drive.google.com/file/d/1cN2E9rZ2lJcv7yfkL7Zn4544w_SVoDlC/view?usp=drivesdk"
+        },
+        {
+         "id": "1JaIFt-n0hFf1WkN6MswGX6AY75BDt1B3",
+         "name": "التربية_الفنية_الصف_الأول_ثانوي_الجديد_251215_073926_1.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 29398346,
+         "modifiedTime": "2026-10-30T12:57:04.325Z",
+         "webViewLink": "https://drive.google.com/file/d/1JaIFt-n0hFf1WkN6MswGX6AY75BDt1B3/view?usp=drivesdk"
+        },
+        {
+         "id": "1iwYV23loFLeLqrfG9AqOX6i4uOu0z5Fk",
+         "name": "العلوم_الهندسية_الصف_الأول_ثانوي_الجديد_251215_073820.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 14502947,
+         "modifiedTime": "2026-10-30T12:56:55.149Z",
+         "webViewLink": "https://drive.google.com/file/d/1iwYV23loFLeLqrfG9AqOX6i4uOu0z5Fk/view?usp=drivesdk"
+        },
+        {
+         "id": "1fISSuTeZEytuwrWyOD96UIOsk0Jfo8Kd",
+         "name": "تكنولوجيا_المعلومات_والاتصالات_الصف_ال_251215_073653.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 28105854,
+         "modifiedTime": "2026-10-30T12:56:47.155Z",
+         "webViewLink": "https://drive.google.com/file/d/1fISSuTeZEytuwrWyOD96UIOsk0Jfo8Kd/view?usp=drivesdk"
+        },
+        {
+         "id": "1sEPQXZDbpD8Xzus2Lx4as-21xgOriXt1",
+         "name": "الرياضيات_الصف_الأول_ثانوي_الجديدpdf_251215_073546.pdf",
+         "kind": "file",
+         "mimeType": "application/pdf",
+         "size": 66151960,
+         "modifiedTime": "2026-10-30T12:56:37.965Z",
+         "webViewLink": "https://drive.google.com/file/d/1sEPQXZDbpD8Xzus2Lx4as-21xgOriXt1/view?usp=drivesdk"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "root_files": [
+  {
+   "id": "1VuKlsMClyUmuftmc_vJRd5oboDGw2FDc",
+   "name": "اضغط للإنضمام إلى قنواتنا",
+   "kind": "file",
+   "mimeType": "text/plain",
+   "size": 918,
+   "modifiedTime": "2026-10-30T06:02:47.090Z",
+   "webViewLink": "https://drive.google.com/file/d/1VuKlsMClyUmuftmc_vJRd5oboDGw2FDc/view?usp=drivesdk"
+  }
+ ],
+ "unenumerated": [],
+ "stats": {
+  "total_files": 324,
+  "total_folders": 53,
+  "drive_calls": 56,
+  "excluded": [
+   "القرآن الكريم كاملاً"
+  ]
+ }
+}

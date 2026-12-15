@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- خلفية نافذة/بدء داكنة بهوية الشعار (لا وميض أبيض عند الفتح) -->
+    <style name="Theme.Maktaba" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#0A1310</item>
+        <item name="android:statusBarColor">#0A1310</item>
+        <item name="android:navigationBarColor">#0A1310</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>مكتبة الروّاد</title>
+<style>
+:root{--bg:#071a24;--panel:#0b2432;--panel2:#0e2c3d;--text:#e9f4ee;--muted:#9db8ad;--green:#2ee66b;--cyan:#22d3ee;--border:#17404f}
+*{box-sizing:border-box}body{margin:0;flex-direction:column;font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--text);height:100vh;display:flex;overflow:hidden}
+#topbar{background:var(--panel);border-bottom:1px solid var(--border);display:flex;align-items:center;gap:26px;padding:8px 22px;flex-wrap:wrap}
+#brand{padding:6px 0;display:flex;gap:12px;align-items:center}
+#brand img{width:52px;height:52px;border-radius:14px}
+#brand h1{font-size:21px;margin:0;background:linear-gradient(90deg,var(--green),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+#brand small{color:var(--muted)}
+#nav{display:flex;gap:8px;flex-wrap:wrap}
+.navbtn{text-align:center;border:1px solid var(--border);background:none;border:0;color:var(--text);padding:10px 12px;border-radius:10px;cursor:pointer;font-size:15px}
+.navbtn:hover{background:var(--panel2)}.navbtn.on{background:linear-gradient(90deg,rgba(46,230,107,.18),rgba(34,211,238,.18));color:#fff}
+.bigbtn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;min-height:170px;text-align:center;border-radius:22px;padding:26px;cursor:pointer;background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--border);transition:.15s}
+.bigbtn:hover{border-color:var(--green);transform:translateY(-3px)}
+.bigbtn .ic{font-size:52px}.bigbtn h3{margin:0;font-size:22px}.bigbtn p{margin:0;color:var(--muted)}
+.stagegrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;max-width:1100px;margin:26px auto}
+#main{flex:1;display:flex;flex-direction:column;min-width:0}
+#top{padding:16px 22px 10px;display:flex;gap:14px;align-items:center}
+#top h2{margin:0;font-size:23px;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#search{width:340px;max-width:45%;padding:10px 14px;border-radius:12px;border:1px solid var(--border);background:var(--panel);color:var(--text);font-size:15px}
+#crumbs{padding:0 22px;color:var(--muted);font-size:14px}
+#crumbs b{color:var(--green);cursor:pointer}
+#content{flex:1;overflow-y:auto;padding:16px 22px 30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:16px;padding:16px;cursor:pointer;transition:.15s}
+.card:hover{border-color:var(--green);transform:translateY(-2px)}
+.card .ic{font-size:30px}.card h3{margin:8px 0 4px;font-size:16px;line-height:1.5}
+.card p{margin:0;color:var(--muted);font-size:13px;line-height:1.7}
+.sec{margin:22px 0 10px;font-size:18px;color:var(--cyan)}
+.row{display:flex;align-items:center;gap:12px;background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:12px 16px;margin-bottom:10px;cursor:pointer}
+.row:hover{border-color:var(--green)}
+.row .ic{font-size:24px}.row .t{flex:1;min-width:0}.row .t b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row .t span{color:var(--muted);font-size:13px}
+.badge{background:rgba(46,230,107,.15);color:var(--green);padding:3px 10px;border-radius:20px;font-size:12px;white-space:nowrap}
+.btn{background:linear-gradient(90deg,var(--green),var(--cyan));color:#04222b;border:0;padding:10px 20px;border-radius:12px;font-weight:700;cursor:pointer;font-size:15px}
+.btn.ghost{background:var(--panel2);color:var(--text);border:1px solid var(--border)}
+.btn:disabled{opacity:.5;cursor:wait}
+#viewer{position:fixed;inset:0;background:var(--bg);display:none;flex-direction:column;z-index:20}
+#vbar{display:flex;gap:10px;align-items:center;padding:12px 18px;background:var(--panel);border-bottom:1px solid var(--border)}
+#vbar b{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#vbody{flex:1;overflow:auto;display:flex;justify-content:center;padding:18px}
+#vbody canvas{box-shadow:0 4px 30px rgba(0,0,0,.5);background:#fff}
+video,audio{max-width:100%}audio{width:640px;margin-top:60px}
+.opt{display:block;width:100%;text-align:right;margin:8px 0;padding:13px 16px;border-radius:12px;border:1px solid var(--border);background:var(--panel);color:var(--text);cursor:pointer;font-size:16px}
+.opt.right{border-color:var(--green);background:rgba(46,230,107,.15)}
+.opt.wrong{border-color:#e05252;background:rgba(224,82,82,.15)}
+.progress{height:8px;background:var(--panel2);border-radius:6px;overflow:hidden;margin:12px 0}
+.progress i{display:block;height:100%;background:linear-gradient(90deg,var(--green),var(--cyan));transition:width .3s}
+.chat{max-width:860px;margin:auto}
+.msg{background:var(--panel);border:1px solid var(--border);border-radius:16px;padding:14px 18px;margin:10px 0;line-height:1.9;white-space:pre-wrap}
+.msg.me{border-color:var(--cyan)}
+textarea,input[type=text]{width:100%;padding:12px;border-radius:12px;border:1px solid var(--border);background:var(--panel);color:var(--text);font-size:15px;font-family:inherit}
+select{padding:10px;border-radius:10px;background:var(--panel);color:var(--text);border:1px solid var(--border);font-size:15px}
+.empty{color:var(--muted);text-align:center;padding:50px;font-size:17px}
+#toast{position:fixed;bottom:22px;right:50%;transform:translateX(50%);background:var(--panel2);border:1px solid var(--green);padding:12px 22px;border-radius:14px;display:none;z-index:50}
+.ann{background:linear-gradient(90deg,rgba(46,230,107,.14),rgba(34,211,238,.14));border:1px solid var(--border);border-radius:16px;padding:14px 18px;margin-bottom:14px;line-height:1.8}
+</style>
+</head>
+<body>
+<header id="topbar">
+  <div id="brand"><img src="logo.png"><div><h1>مكتبة الروّاد</h1><small>نسخة اللابتوب 💻</small></div></div>
+  <nav id="nav"></nav>
+</header>
+<div id="main">
+  <div id="top"><h2 id="title">المكتبة</h2><input id="search" placeholder="🔍 ابحث عن كتاب أو مذكرة..."></div>
+  <div id="crumbs"></div>
+  <div id="content"></div>
+</div>
+<div id="viewer">
+  <div id="vbar"><button class="btn ghost" id="vclose">✕ إغلاق</button><b id="vtitle"></b>
+    <span id="vtools"></span></div>
+  <div id="vbody"></div>
+</div>
+<div id="toast"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

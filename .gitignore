@@ -1,0 +1,19 @@
+# Secrets — never commit
+*.keystore
+*.jks
+.env
+.env.*
+*service-account*.json
+local.properties
+
+# Build outputs
+*.apk
+*.aab
+*.idsig
+build/
+*/build/
+dist/
+node_modules/
+__pycache__/
+*.log
+.gradle/
